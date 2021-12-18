@@ -32,4 +32,4 @@ This game will include everything that I have wanted in a game that other develo
 * Maps
 * Characters
 * Story
-* [Plug-ins](https://github.com/Setanta357/CC-Dev/wiki/Plug-ins)
+* [Plug-ins](https://github.com/Setanta357/CC-Dev2/wiki/Plug-ins)
