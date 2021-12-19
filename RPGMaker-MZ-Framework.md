@@ -192,7 +192,7 @@ Game_Map.prototype.showGab = function(message){
 
 ```
 
-### Overwriting functions on objects
+### Overwriting functions (on objects)
 
 Sometimes we want to redefine a function thats attached to an object. We've seen this in other languages when we extend an object, we would usually use an @override annotation, or just outright redefine. However, If we want to redefine or add to an already existing function, we need to 'capture' the original function, redefine the function, optionally we can call the captured version, and then define our own code. You will use this a lot to override 'initialize' functions, so let's look at an example where we would be adding a Window_Gab() object to a Scene_Map object during initialization.
 
@@ -207,7 +207,8 @@ Scene_Map.prototype.initialize = function(){
 }
 ```
   
-We see that in the first line, we capture the 
+We see that in the first line, we capture the original function, 'Scene_Map.prototype.initialize' in the variable Setanta.GAB.Scene_Map_Initialize. Then inside the newly defined Scene_Map.prototype.initialize function definition, we call the original function, using the .call(this) extension. The 'this' key word works like normal, and the call(this) function instantiates the original function but makes it refer to the current object. Then we see some other code, this is the new code that will also get executed whenever Scene_Map.prototype.initialize is called later. We will look at making new objects and extending objects in the next section.  
+
 ## Objects  
   
 ## Inheritance/Polymorphism 
