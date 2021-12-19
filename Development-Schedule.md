@@ -1,0 +1,28 @@
+# Development Schedule  
+This page will denote the schedule and priority for the development of the game as a whole. I will try to update this weekly, or whenever a milestone has been reached. The items denoted will be the following:  
+* Plug-ins/Mechanics
+* Characters
+* Character Busts
+* Scenes
+* Maps
+* Resources  
+  
+## Priorities  
+This section denotes which items are the highest priority at the time of the update.
+
+Item | Priority
+---|---
+Plug-ins | Highest
+Resources | Medium
+Characters | Low
+Maps | Low
+Character Busts | Low
+Scenes | Low
+
+
+## Schedule  
+  
+Week | Planned | Developed
+---|---|----
+12/12 - 12/18 | Gab Messages Plug-in, Quest Log Plug in | Gab Messages (Then erased), Half of Quest Log
+12/19 - 12/25 | Gab Messages, Quest Log, and Progression System Plug-ins | TBD
