@@ -175,7 +175,39 @@ Setanta.GAB.fontSize = PluginManager.parameters(Setanta.GAB.pluginName)['font_si
 ```
 
 ## Defining New Functions  
+  In most programming languages, you define a new function as  returnType functionName(parameterList) {}. However in javascript, they said 'ah nah, we don't want to do it that way', and decided that function declaration is going to have the syntax:  
+```js
+MyFunction = function(parameterList) {
+//code stuffs
+}
+```  
+### New Functions on Objects
+However, javascript has made it easier to extend the definition of an object, by being able to retroactively define new functions. To do this, we need to access the 'prototype' property of an object, then assign it a function. For example, if we want to add the function showGab(message) to the already defined Game_Map() object, we would do it like so:
+
+```js
+
+Game_Map.prototype.showGab = function(message){
+//code stuffs
+}
+
+```
+
+### Overwriting functions on objects
+
+Sometimes we want to redefine a function thats attached to an object. We've seen this in other languages when we extend an object, we would usually use an @override annotation, or just outright redefine. However, If we want to redefine or add to an already existing function, we need to 'capture' the original function, redefine the function, optionally we can call the captured version, and then define our own code. You will use this a lot to override 'initialize' functions, so let's look at an example where we would be adding a Window_Gab() object to a Scene_Map object during initialization.
+
+```js
+
+Setanta.GAB.Scene_Map_Initialize = Scene_Map.prototype.initialize;
+Scene_Map.prototype.initialize = function(){
+    Setanta.GAB.Scene_Map_Initialize.call(this);
+    var gabRect = this.getGabRect();
+    this._gabWindow = new Window_Gab(gabRect);
+    this.addWindow(this._gabWindow);
+}
+```
   
+We see that in the first line, we capture the 
 ## Objects  
   
 ## Inheritance/Polymorphism 
