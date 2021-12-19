@@ -110,10 +110,7 @@ For any commands, or functions that we want to allow the user of the plug-in to 
   
   
 For a more in depth list of annotations, refer to the document [here.](https://docs.google.com/document/d/176S5ldh330fltOy9IEsrcAfeIWGkelWa/edit)
-
-
-
-
+  
 ## Auto-run Code  
   Sometimes you need some code to run on start up, such as when you need a file to load information, or you NEED functions defined for some reason or another. Thanks to javascripts equivalent to lambda expressions and its nonsensical approach at programming, we can do this two ways, that are mostly equivalent.  
   
@@ -133,9 +130,50 @@ The notation for this is either of the following:
 Anything inside of the curly brackets gets executed on start up.  
   
 ## Loading Files  
+  Sometimes we need to load data from files included with the project, such as a json file full of quests, etc. One way to do this using javascript is to make an XML Get Request. If we have a valid filepath for the file, we can do the following:  
+```js
+getFileContents = function(filePath) {
+    //Create Request Object
+    var request = new XMLRequest();
+    // Open file
+    request.open('GET', filePath);
+    // Override the message type                
+    request.overrideMimeType('application/json');  
+     // On Success Do the Following
+    request.onload = function(){
+        if(request.status < 400) {
+            callbackFunction(request.responseText);
+            ///or
+            callbackFunction(request.responseJSON);
+        }
+    }
+    //Send the Request Through
+    request.send();
+}
+```  
   
+Get the response via request.responseText or request.responseJSON, and then pass that to your desired function on success. Use this format, because we can not store the response in a normal way.  
+  
+
 ## Using Annotated Parameters  
-  
+  Above, we seen that we can create parameters that get used by the Plug-in manager, let's see how to use them in the code. Firstly, we can access the plug-in manager through the 'PluginManager' object. When we want to access a parameter, we have to specify the '.parameters' object inside the PluginManager object. Then we specify which plug-in's parameters we are accessing using the plug-in name, i.e. the file name. Lastly, we pass the key, that is, the @text value for that parameter, in square brackets.
+
+Example:  
+```js
+Setanta.GAB.pluginName = "SetantaGabMessages.js";
+/*:
+* ...
+* @param Font Size
+* @text font_size
+* @desc The font size of the displayed message
+* @default 14
+* ...
+*/
+
+Setanta.GAB.fontSize = PluginManager.parameters(Setanta.GAB.pluginName)['font_size'];
+
+```
+
 ## Defining New Functions  
   
 ## Objects  
