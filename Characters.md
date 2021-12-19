@@ -1,6 +1,16 @@
 # Characters  
   
 This page contains all the information of all the characters in the game. Each character has a name, relationship to the MC, Description, Locations, and Quest Lines.
+  
+### Location Template
+ --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+Morning | - | - | - | - | - | - | - 
+Noon | - | - | - | - | - | - | - 
+Afternoon | - | - | - | - | - | - | - 
+Evening| - | - | - | - | - | - | - 
+Night | - | - | - | - | - | - | -  
+  
 
 ## Table of Contents
 * [Badb](#badb)  
@@ -23,7 +33,42 @@ This page contains all the information of all the characters in the game. Each c
 ## Badb  
 ​  
 ## Christine  
-​
+
+### Relationship  
+Relationship to MC: Older 'roommate'  
+  
+### Description 
+Intelligent and cold to the MC. She spends most of her time in her room, or at Jenny's house. She doesn't harbor strong emotions towards the MC one way or another, and will often want to retreat back to her room to be left alone. She speaks in a "matter-of-fact" type of pattern. She dresses rather conservatively because she doesn't care for the attention from men. She does however have a secret interest in women, specifically her friend Jenny. Whenever Jenny's name is mentioned, Christine's interest is piqued. Most of her story progression revolve around Jenn.  
+  
+Design Note: She is designed after 177013.  
+  
+### Locations
+ --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+Morning | - | - | - | - | - | - | - 
+Noon | - | - | - | - | - | - | - 
+Afternoon | - | - | - | - | - | - | - 
+Evening| - | - | - | - | - | - | - 
+Night | - | - | - | - | - | - | -  
+  
+### Quest Lines
+  
+Meeting Christine During Prologue unlocks this quest  
+
+**Christine's Emergence**
+* Meet Jenny (You need to find jenny and get her added to the Progression System)
+* Talk to Christine in the Afternoon (After meeting Jenny, MC brings up her name, and notices that she is really interested)
+    * This will cause **Event 1**
+* Find a way into her room (This will be by having Jenny come over, Christine will leave her room open, use this chance to grab her spare room key)
+* Visit her in the morning (Using the key, you now have a chance to corrupt her further given that she is ready to progress)
+    * While Christine is angry with you, distract her by using Jenny's name, in this time of high emotions **Event 2** happens
+* Visit her at school  (You will embarrass her at school in front of Jenny, This will cause her to hate you, and make it very difficult to talk to her)
+* Iff Jenny is progress far enough, invite her home, otherwise get Christine and Jenny into detention by stealing their homework. Visit the school during the morning after both homework assignments are in possession, this will kick off a cut-scene where they get detention
+    * Visit them in detention, this will cause **Event 3** to happen, alternatively, When Jenny Comes over will also kick off a cut-scene. Note that Christine is still too nervous to be seen in front of Jenny.
+    * Depending on how far Jenny has been progressed will determine which scene plays, either Jenny is shy and reserved but let's it happen and MC casts spell and reassures Christine that she should be corrupted more, OR she is relaxed and into it, in which case the MC still assures her to corrupt, OR she will initiate the scene and she will tell Christine to be more corrupt. Iff Jenny is enslaved, a small scene will play where MC tells her to act normal.
+* TBD  
+  
+
 ## Damien  
   
 ### Backstory
