@@ -46,7 +46,65 @@ Setanta.GAB.pluginName = "SetantaGabMessages.js";
 The first line adds a field, 'Setanta', to the global 'Imported' object. In other plugins, if Imported.Setanta already exists, then they will know that another Setanta Plug in is available. The second line defines another Global object, but is given the field GAB, which helps denote that this object is from the Gab Messages plug-in we are making. Lastly, Setanta.GAB.pluginName contains the value 'SetantaGabMessages.js' which is the name of the plug-in file, this will be helpful later when we are using the plugin manager. 
 
 ## Annotations  
+  In order to get the Plug-in to work with RPGMaker's Plug-in manager, a set of annotations is needed. Either at the beginning of the file, or just after the import statements, you should include your annotation block. RPGMaker annotations are similar to normal annotations, with only a few differences. Firstly, the first line of the RPGMaker Annotations has the form /*: instead of the traditional /**. This is to help the RPGMaker software distinguish which annotation block is for the Plugin Manager. Let's look at an example annotation
+
+```js
+/*:
+* @author Setanta
+* @target MZ
+* @plugindesc Displays a small message window on the map screen with a customizable message
+* @orderAfter Visu_MZ_core.js
+*
+* @param Font Size
+* @text font_size
+* @desc The font size of the displayed message
+* @default 14
+*
+* @param Enabled
+* @text enabled
+* @type boolean
+* @default on
+*
+* @command Show Gab Message
+* @text 'show_gab'
+* @desc Adds a message to the gab window and displays it
+* 
+* @arg message
+* @text 'message'
+* @type string  
+* @default none
+*
+* @help:
+* This plug-in is used for displaying a short 1 or 2 line message on the left hand side of the screen, outside of dialogues.
+* To use this plug-in in game, either make a call to 'Show Gab' and set the argument 'message' to what ever message you want. 
+* If you want your message to have 2 lines, make sure to add in the characters \n to specify where the second line starts.
+* Alternatively, you can also make a call to $gameMap.showGab(message) as a script call. The message variable here works the same
+*
+* Setting the font size is as easy as changing the parameter 'font size' to what ever you prefer. However, this plug-in is designed 
+* to work with smaller font sizes, so change at your own risk. It may look wonky if the text gets too big
+*
+* A future feature of this plug-in is to accommodate changing the text color and recognizing the other text based commands as well.
+*/
+```
+
+The first annotation is <ins>**@author**</ins>, this will fill the author window with what is specified afterwards. 
+// Put image here  
   
+The second annotation <ins>**@target**</ins>, denotes which version of RPGMaker this plug-in is for. This is not required, but is helpful to prevent use with other versions like MV or VXAce, as this plug-in may not work with those.  
+  
+The <ins>**@plugindesc**</ins> is used to fill in the Plug-in Description window in the plug-in manager. This is usually a 1 sentence description, and is optional, but usually included.  
+  
+The annotation <ins>**@orderAfter**</ins> is used when a plug-in relies on another already installed plug-in. This can be common when you have multiple plug-ins from the same person. Order After denotes that on the plug-in list, this must be lower than the specified plug-in. There is also a <ins>**@orderBefore**</ins> annotation that specifies the opposite.  
+  
+<ins>**@param**</ins> denotes a parameter that the user is able to define directly from the plug-in manager. It is labeled by value specified, and referenced by the plug-in manager in the code by the value after the <ins>**@text**</ins> annotation. A description for the parameter can be given by the <ins>**@desc**</ins> annotation. If a parameter must a specified type, such as 'int', 'boolean', 'char' etc, you can specify that by the <ins>**@type**</ins> annotation as we see for the 'Enabled' parameter. Lastly, using the <ins>**@default**</ins> parameter, we can give it a default value. Note that 'on' and 'off' also work for boolean values.  
+  
+For any commands, or functions that we want to allow the user of the plug-in to use, we can define some of their information here, such as the command name, via the <ins>**@command**</ins> annotation. We can set the text that the plug-in manager uses to recognize it in the code using the <ins>**@text**</ins> annotation, and as always we can provide a description with <ins>**@desc**</ins>. Any arguments that are needed for this command can be specified below it using the <ins>**@arg**</ins> annotation. We can also give it a description, type, and default values just like parameters.  
+  
+For a more in depth list of annotations, refer to the document [here.](https://docs.google.com/document/d/176S5ldh330fltOy9IEsrcAfeIWGkelWa/edit)
+
+
+
+
 ## Auto-run Code  
   
 ## Using Annotated Parameters  
