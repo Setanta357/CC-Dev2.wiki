@@ -210,6 +210,45 @@ Scene_Map.prototype.initialize = function(){
 We see that in the first line, we capture the original function, 'Scene_Map.prototype.initialize' in the variable Setanta.GAB.Scene_Map_Initialize. Then inside the newly defined Scene_Map.prototype.initialize function definition, we call the original function, using the .call(this) extension. The 'this' key word works like normal, and the call(this) function instantiates the original function but makes it refer to the current object. Then we see some other code, this is the new code that will also get executed whenever Scene_Map.prototype.initialize is called later. We will look at making new objects and extending objects in the next section.  
 
 ## Objects  
+  Objects in javascript are fucking weird ok. We have two type of objects, and for all intents and purposes they act the same fucking way. The first object, or notation, is whats called 'json', or Javascript Object Notation. You have seen this before, and it takes the form of the following:  
+```json  
+{  
+    "field1": "val1",
+    "field2": "val2",
+    ....
+}
+```  
+  
+We can dynamically add fields to a json object by simply defining them and giving them a value, as so:
+```js
+var myJson = {};
+myJson.randomField = "randomBullshit";
+```
+ Which will instantiate an empty object, then add the field 'randomField', and give it the value "randomBullshit". This is a nifty property of js, but it's still bullshit.   
+  
+Now onto a more familiar approach, that is of course bastardized (because javascript). 
+  
+We can define a 'constructor' for an object like so:
+```js
+
+function My_Object(){
+    this.initialize.apply(arguments, this);
+}
+
+My_Object.prototype.initialize = function(){
+//Code stuffs
+}
+```
+
+The first function is the 'Constructor', and you are free to define any arguments you want. You will often see .apply(...this); Which is a short hand way of doing it, but often times this will bug out. Next we have to define the initialize function, which is in essence the TRUE constructor of the object. The first function is more of a way to declare the Type of object. Like before, we see that we have to define initialize using the prototype modifier, this is because its a retroactive declaration, and also be js is bullshit. From here, we are allowed to define other functions on this object, and fields as necessary. However, to declare a field for this object, inside any of the class functions we need to define it using the syntax: ```this.fieldName``` which adds the field to the object and makes it an instance field.   
+Example:   
+```js
+My_Object.prototype.doSomething = function(theThing){
+    this.somethingField = theThing;
+    return "oof";
+}
+```  
+We see that we define the function like usual, using the prototype modifier, and we are adding the field 'somethingField' to the object. After this, whenever we need this function, if we are inside another instance function we can call this.doSomething(something), or if we have reference to it such as obj = new My_Object(), <-- btw, its normal object instantiation, who would have guessed, and we then call it like normal: obj.doSomething().  
   
 ## Inheritance/Polymorphism 
   
