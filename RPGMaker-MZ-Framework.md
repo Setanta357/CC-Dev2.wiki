@@ -306,8 +306,10 @@ Just like scenes, I will attempt to denote each window class and all its feature
 ## Game System  
   
 ## Game Map  
+  The Game Map is an object of type Game_Map(), a shocker i know. It is accessible through the global variable $gameMap. The game map contains the current map information, such as events, location data, etc. Generally whenever you make a class that override the Scene_Map class, the game interpreter will try to call whatever Scene_Map function you are trying to create THROUGH $gameMap. This will often lead to errors if you do not also define the same function for the Game_Map class. I am not 100% sure why this happens, but it does. The Game_Interpreter is currently a big ass mystery to me.  
   
 ## Actors  
+  Actors in the game refer to the characters listed in the Database portion. Each actor comes with fields for Name, Nickname, Class, etc and an actor_id. Their id is their place on the actor list, e.g. Default Character at 001 has id 1. Actors can be accessed through $gameActors, however at the present time I am unsure how to specifically grab one or another actor.  
   
 ## Graphics  
   A 'Graphics' object is used a lot through out the code. RPGMaker has official API documentation on it [here](https://developer.rpgmakerweb.com/rpg-maker-mz/Graphics.html)
