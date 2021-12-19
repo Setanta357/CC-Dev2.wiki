@@ -6,7 +6,8 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 
 
 ## Current Plug-ins
-* Gab Messages: Author Setanta  
+* [Gab Messages](#setanta-gab-messages)
+* [Quest Log](#setanta-quest-log)  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
 //Text Image plugin  
