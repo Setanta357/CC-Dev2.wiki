@@ -33,7 +33,79 @@ Because of this, he has turned out to be a middle aged 'loser'. He work's for a 
   
 However, when he returns to work, he finds a heartbreaking scene unfold, Gaby is screwing their boss. The MC overhears Bryce and Gaby's conversation where she admits that she is leading Damien on for the attention. (This is optional from the players view point). Afterwards, Damien returns to his depressing little apartment. After getting home, his dog demands that they go out for a walk.  
   
-Damien then takes his dog to the park, where he witnesses a domestic dispute unfold
+Damien then takes his dog to the park, where he witnesses a domestic dispute unfold. Due to Damien's 'nice guy' nature, he rushes over to try to stop it. After witnessing a random guy smack the girl he was with, Damien throws himself in between them, in some misguided attempt to be heroic.  The guy gives Damien 1 chance to move, and Damien refuses. The guy then shoots Damien, killing him almost instantly.  
+  
+After dying, Damien comes to in what is believed to be the spirit world. Here, he crosses paths with a crow. This crow happens to be the goddess Morrigan. She say's that she is the last of the gods, and that she wishes for some entertainment before fading away. She then grants Damien what is left of her power by possessing him. Morrigan then 'revives' Damien, but takes him back to when he was younger. She explains that this is his 'second chance' at life, and that he now has the power to make all of his dreams come true. Unbeknownst to Damien, Morrigan removed most of his inhibitions, effectively 'corrupting' him. This allows him to start to take what he wants without his conscience getting in the way.  
+  
+The first thing Morrigan does is to display the powers she bestowed onto Damien, by using some of her corruption power on Rosaline.
+  
+### Relation
+The MC
+
+### Locations
+Wherever the player goes. Notable locations to visit: School, Bedroom, Shower, Dinner Table  
+  
+### Quest Lines  
+  
+The games Main Quest Line revolves around Damien, the MC.   
+As of 12-18-21, the working Quest Lines are:  
+**Meet the Locals**  
+* Meet 8 People ('People' denotes the characters that can get added to the progression system)  
+  
+This quest tracks the amount of people you have met in the game
+  
+**Spread the Word**    
+* Corrupt at least 5 people to level 3 or above  
+* Release Morrigan in the Under Ground Lair beneath the Library  
+* Corrupt 10 people at least level 3 and above  
+* Talk to Morrigan, she grant's you more power, this completes the quest, and starts a hidden one    
+    
+The purpose of this quest is to get the player acclimated to the game, and start the next bit of story.  
+  
+**Hidden Quest**  
+* Corrupt at least 5 people to level 4+.  
+* Meet Nemain and Badb, they give you more power, the power on domination, this starts the next Quest  
+  
+This quest will start without the player knowing. It will be implemented using game variables and switches and will not be added to the quest log. Upon successfully getting at least 5 people up to level 4, a cut scene will play which introduces Nemain and Badb. Once the player goes to sleep that night, they will visit the player in the spirit world and talk to him. At this point they will decide to give you some of their power as well. This power is what allows Damien to enslave people via Mind Control. They explain that they are Morrigan's sisters, and that she is actually "Morrigu", one of the three sister goddesses that comprise the Morrigan. After some explaining from Damien, the two are playful and decide they would love to usurp Morrigu, as she has always been the strongest. Due to the Damiens strength, they believe that he can get strong enough to enslave Morrigu, so they give him some of their power, and tell him to get stronger. To do so, he needs to enslave the strongest willed people, the Principal, The Police Chief, and the Mayor.
+  
+**Taking Control**  
+* Corrupt Principal to level 4+ and dominate  
+* Corrupt Police Chief to level 4+ and dominate  
+* Corrupt Mayor to level 4+ and dominate
+* Talk to Nemain and Badb they want you to take Morrigan  
+* When ready, go to Nemain and Badb to take morrigan, this completes the quest and starts the next hidden one  
+  
+This quest is to expose the player to domination and enslavement, as well as progress the story with Morrigan and her sisters. You enslave the strongest willed people in town, then follow Nemain and Badb's instruction to enslave Morrigan. During enslavement, Nemain and Badb are now able to inhabit the human world, and have their way with morrigan. Morrigan is not corrupted yet, but she will obey you. That means she will join your party and do whatever acts you want, but will show some hesitation. You can still corrupt her however, to promote her deviant side. Once her corruption level is up to level 4, she will visit you and propose an idea to enslave her sister's as well.
+  
+**Hidden Quest 2**  
+* Get Morrigan up to level 4+.  
+* Talk to Morrigan on a weekday afternoon when her sister's aren't around, this kicks off the next official quest.  
+  
+**Dominion**  
+* Enslave at least 8 people
+* Talk to Morrigan
+* Find Badb and Corrupt her to level 3
+* Find Nemain and Corrupt her to level 3
+* Scene with Morrigan to Corrupt both to level 4
+* Talk to Morrigan
+* Enslave both of them  
+  
+**Hidden Quest 3**  
+* Enslave 90% of possible targets
+* Talk to Morrigan  
+  
+This quest will track overall progress, and a minimum number of slaves. In general to enslave someone, they have to be level 4+, this will mean higher over all corruption. With a high number of slaves, this will show high proficiency with the enslavement powers as well several slaves. This quest unlocks the final hidden content of the game, a chance to unlock the creator goddess Eiocha, who is known for taking the form of a white horse.  
+  
+**New World**  
+* Talk to all 3 Sisters in the hidden lair
+* "Get Ready" - asks to save
+* Jump into past as Eiocha is forming
+* Scene plays, as you attempt to Enslave Eiocha, she fights back, depending on how many people you have enslaved multiple endings play out
+* Scene 1: Not enough, she reflects your powers back on you and you enslave yourself. This leads to her using you to conceive Cernunnos and nothing changes
+* Scene 2: Just enough, its an even fight, but to push you over the edge the three sisters feed you some power and you win out
+* Scene 3: All of them, you are fighting a hopeless battle, you are getting beat back really badly. You strain to put all of your power into a single attack and doing so sends a shock wave through time. A scene plays where Rosaline, Christine, and Freya are 'having fun' but notice a sensation and they know to 'send power', then the Teresa, Rose, and The principal, Then the mayor, and others, and you overwhelmingly blast Eiocha. This results in you freely enslaving and using her. The player can then choose to continue play or watch the endgame content.
+* Endgame content: the world is yours and you get to see everyone in one scene or another
+
 ## Dorothy  
 ​  
 ## Freya  
