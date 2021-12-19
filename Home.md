@@ -28,7 +28,7 @@ This game will include everything that I have wanted in a game that other develo
 * General
 * Game-play
 * Resources
-* Mechanics
+* [Mechanics](https://github.com/Setanta357/CC-Dev2/wiki/Mechanics)
 * Maps
 * [Characters](https://github.com/Setanta357/CC-Dev2/wiki/Characters)
 * Story
