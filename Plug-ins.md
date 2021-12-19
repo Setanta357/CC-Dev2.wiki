@@ -13,7 +13,6 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 //Text Image plugin  
 //Galv Message Bust  
 //Galv VN Choices  
-//Setanta Quest Log  
   
   
 ## Making Plug-ins
