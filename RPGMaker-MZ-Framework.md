@@ -7,6 +7,7 @@ This will also serve as a reference for plug-in development, and potential 'intr
 ## Table of Contents
 
 * [Getting Started](#getting-started)
+* [Imports](##import-statements)
 * [Annotations](#annotations)
 * [Auto-Run Code](#auto-run-code)
 * [Loading Files](#loading-files)
