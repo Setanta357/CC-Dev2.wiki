@@ -9,6 +9,7 @@ This will also serve as a reference for plug-in development, and potential 'intr
 * [Getting Started](#getting-started)
 * [Annotations](#annotations)
 * [Auto-Run Code](#auto-run-code)
+* [Loading Files](#loading-files)
 * [Using Annotated Parameters](#using-annotated-parameters)
 * [Defining New Functions](#defining-new-functions)
 * [Objects](#objects)
@@ -38,12 +39,15 @@ Importing at the beginning of the file allows for compatibility, amongst other p
   
 ### Import Statements  
 ```js
-var Imported.Setanta = Imported.Setanta || {};
+var Imported = Imported || {};
+Imported.Setanta = true;
+
+var Setanta = Setanta || {};
 Setanta.GAB = Setanta.GAB || {};
 Setanta.GAB.pluginName = "SetantaGabMessages.js";
 ```
 
-The first line adds a field, 'Setanta', to the global 'Imported' object. In other plugins, if Imported.Setanta already exists, then they will know that another Setanta Plug in is available. The second line defines another Global object, but is given the field GAB, which helps denote that this object is from the Gab Messages plug-in we are making. Lastly, Setanta.GAB.pluginName contains the value 'SetantaGabMessages.js' which is the name of the plug-in file, this will be helpful later when we are using the plugin manager. 
+The first line defines an 'Imported' object if it doesn't already exist, this is standard for most plug-ins. Then we give and set a field called 'Setanta' and set it to true, this denotes that a Setanta plug-in has been imported somewhere. Next we define a Setanta object that will refer to Setanta brand plug-ins. Next we are setting the GAB field of that object if it doesn't already exist. Lastly, we are storing the plug-in file name in a variable under the Setanta.GAB object for later use with the plug-in manager.
 
 ## Annotations  
   In order to get the Plug-in to work with RPGMaker's Plug-in manager, a set of annotations is needed. Either at the beginning of the file, or just after the import statements, you should include your annotation block. RPGMaker annotations are similar to normal annotations, with only a few differences. Firstly, the first line of the RPGMaker Annotations has the form /*: instead of the traditional /**. This is to help the RPGMaker software distinguish which annotation block is for the Plugin Manager. Let's look at an example annotation
@@ -87,18 +91,22 @@ The first line adds a field, 'Setanta', to the global 'Imported' object. In othe
 */
 ```
 
-The first annotation is <ins>**@author**</ins>, this will fill the author window with what is specified afterwards. 
+The first annotation is <ins>**@author**</ins>, this will fill the author window with what is specified afterwards.  
 // Put image here  
   
 The second annotation <ins>**@target**</ins>, denotes which version of RPGMaker this plug-in is for. This is not required, but is helpful to prevent use with other versions like MV or VXAce, as this plug-in may not work with those.  
   
 The <ins>**@plugindesc**</ins> is used to fill in the Plug-in Description window in the plug-in manager. This is usually a 1 sentence description, and is optional, but usually included.  
-  
+//put image here  
+    
 The annotation <ins>**@orderAfter**</ins> is used when a plug-in relies on another already installed plug-in. This can be common when you have multiple plug-ins from the same person. Order After denotes that on the plug-in list, this must be lower than the specified plug-in. There is also a <ins>**@orderBefore**</ins> annotation that specifies the opposite.  
   
 <ins>**@param**</ins> denotes a parameter that the user is able to define directly from the plug-in manager. It is labeled by value specified, and referenced by the plug-in manager in the code by the value after the <ins>**@text**</ins> annotation. A description for the parameter can be given by the <ins>**@desc**</ins> annotation. If a parameter must a specified type, such as 'int', 'boolean', 'char' etc, you can specify that by the <ins>**@type**</ins> annotation as we see for the 'Enabled' parameter. Lastly, using the <ins>**@default**</ins> parameter, we can give it a default value. Note that 'on' and 'off' also work for boolean values.  
+//put image here   
   
 For any commands, or functions that we want to allow the user of the plug-in to use, we can define some of their information here, such as the command name, via the <ins>**@command**</ins> annotation. We can set the text that the plug-in manager uses to recognize it in the code using the <ins>**@text**</ins> annotation, and as always we can provide a description with <ins>**@desc**</ins>. Any arguments that are needed for this command can be specified below it using the <ins>**@arg**</ins> annotation. We can also give it a description, type, and default values just like parameters.  
+//put image here  
+  
   
 For a more in depth list of annotations, refer to the document [here.](https://docs.google.com/document/d/176S5ldh330fltOy9IEsrcAfeIWGkelWa/edit)
 
@@ -106,6 +114,24 @@ For a more in depth list of annotations, refer to the document [here.](https://d
 
 
 ## Auto-run Code  
+  Sometimes you need some code to run on start up, such as when you need a file to load information, or you NEED functions defined for some reason or another. Thanks to javascripts equivalent to lambda expressions and its nonsensical approach at programming, we can do this two ways, that are mostly equivalent.  
+  
+The notation for this is either of the following:  
+```js 
+
+(function(){
+//function code goes here
+})();
+
+(() => {
+//function code goes here
+})();
+
+```
+
+Anything inside of the curly brackets gets executed on start up.  
+  
+## Loading Files  
   
 ## Using Annotated Parameters  
   
