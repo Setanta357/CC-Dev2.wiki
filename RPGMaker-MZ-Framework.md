@@ -251,14 +251,57 @@ My_Object.prototype.doSomething = function(theThing){
 We see that we define the function like usual, using the prototype modifier, and we are adding the field 'somethingField' to the object. After this, whenever we need this function, if we are inside another instance function we can call this.doSomething(something), or if we have reference to it such as obj = new My_Object(), <-- btw, its normal object instantiation, who would have guessed, and we then call it like normal: obj.doSomething().  
   
 ## Inheritance/Polymorphism 
+  In decent programming languages, when we want to create a new class or object based on a pre-existing one, we would do something like:  
+```java
+class MYClass extends ThatClass {
+//code stuffs
+}
+```   
   
+However, in good ol' javascript fuckery, we have to be extra with it. That said, it's similar to overriding a function, except this time we are capturing a 'prototype' of the object we are extending, because that makes a lot of fucking sense. Look below:  
+```js
+
+function My_Class(){
+    this.initialize.apply(arguments, this);
+}
+
+My_Class.prototype = Object.create(Some_Class.prototype);
+My_Class.prototype.constructor = My_Class;
+
+My_Class.prototype.initialize = function(){
+    Some_Class.prototype.initialize.call(this);
+}
+
+```  
+For whatever reason this works, and we can continue to add to pre-existing function definitions from the base class as follows:  
+```js   
+My_Class.prototype.create = function() {
+    Some_Class.prototype.create.call(this);
+    //our code stuffs here
+}
+```  
+
 ## Game Managers  
+  RPGMaker MZ, and RPGMaker in general use a list of objects a 'managers' for certain things. For instance, there is a SceneManager, which is in charge of managing scenes, a GameSystem manager which is in charge of data flow in the game, a GameMap manager which manages the in game maps etc etc. These are usually accessible through global parameters such as $gameSystem or $gameMap, however sometimes like SceneManager, the object is actually 'SceneManager'. All of the managers will be listed below.  
   
 ## RPGMaker MZ Hierarchy  
+  For several systems in the code, there is a hierarchy to them, in the sense that one object contains objects of another type. This can be see with the SceneManager which contains a "Scene_XXX" object, and the "Scene_XXX" object can contain any number of "Window_XXX" objects. I will document as many of them here as I can find and understand.  
+    
+// Use a Class Diagram to illustrate flow  
   
 ## Scenes  
+  A Scene can be thought of as a container. Its like an invisible bucket that we will with other display items. For example, the Main Menu has a Scene_MainMenu object at its core, and the Scene_MainMenu contains "Window_Status", "Window_Command", and "Window_Gold" objects. Not every scene needs a window however, such as the Scene_Map object, doesnt use a window to display the general map. It does however utilize a "Window_MapName" object to display the name.  
+  
+### Scene Class Diagram  
+  
+As you can see, most scenes are built off of other scenes, I will go through each and denote each of the features that scene object has access too, and maybe a description of what those scenes can do if appropriate.  
   
 ## Windows  
+  If you can see it in the game, it is most likely inside a window. A window is a component that allows items to be displayed to screen, whether its a menu window, or even the Gab Window. This is the building block for a lot of menu related functions. Just as there are several Scene types, there are just as many Window types. Just as before, many windows build off of other windows as well. See below for more details.  
+  
+//Use Class Diagram for Windows here  
+  
+Just like scenes, I will attempt to denote each window class and all its features, and possible a description of what they are for or can do if needed.  
   
 ## Game System  
   
@@ -267,4 +310,4 @@ We see that we define the function like usual, using the prototype modifier, and
 ## Actors  
   
 ## Graphics  
-  
+  A 'Graphics' object is used a lot through out the code. RPGMaker has official API documentation on it [here](https://developer.rpgmakerweb.com/rpg-maker-mz/Graphics.html)
