@@ -106,6 +106,10 @@ This quest will track overall progress, and a minimum number of slaves. In gener
 * Scene 3: All of them, you are fighting a hopeless battle, you are getting beat back really badly. You strain to put all of your power into a single attack and doing so sends a shock wave through time. A scene plays where Rosaline, Christine, and Freya are 'having fun' but notice a sensation and they know to 'send power', then the Teresa, Rose, and The principal, Then the mayor, and others, and you overwhelmingly blast Eiocha. This results in you freely enslaving and using her. The player can then choose to continue play or watch the endgame content.
 * Endgame content: the world is yours and you get to see everyone in one scene or another
 
+### Other  
+The MC will have multiple busts. The first will be the Prologue Bust where he is middle aged. The second will be when he is younger, this will be the main bust. The third will be the Possessed Bust, this is to illustrate when Morrigan is speaking through him. Lastly, there will be an endgame bust, which will illustrate some of the powers effect on the MC and have an overall better physique.  
+With the exception of the first bust, each of these will also have a "nude" version to illustrate when the MC is undressed.
+
 ## Dorothy  
 ​  
 ## Freya  
