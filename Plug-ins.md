@@ -72,9 +72,16 @@ A function "showGab(message)" was also added to the Game_Map object to allow scr
   
 The Window_Gab class was built on top of the Window_MapName object to make use of the Fade-In and Fade-out features. Only the Update and Draw text functions were modified to work with Gab Messages specifically. The window changes shape based on the input size. 1 line with less than 360 px in width is displayed with "center" alignment. Over 360 px, the output is "left" aligned. For multiple lines, the longest width line is chosen to determine the overall window width. To have multiple lines, the Dev must input the '\n' character between lines.
 
-![Sample1](https://i.ibb.co/C53kHy3/sample1.png)  
-![Sample2](https://i.ibb.co/dKTQF8x/sample2.png) ![Sample3](https://i.ibb.co/SK1tss6/sample3.png)
-  
+<p align="center">
+  <img src="https://i.ibb.co/wpzFDM7/sample3.png" />
+</p>
+<p align="center">
+  <img src="https://i.ibb.co/pfCRHYg/sample2.png" />
+</p>
+<p align="center">
+  <img src="https://i.ibb.co/7v0pC1v/sample1.png" />
+</p>
+
   
 ### Setanta Quest Log  
   
