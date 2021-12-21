@@ -94,4 +94,19 @@ If a player has made sufficient progress and can go to the next quest step, the 
   
 **Completing a Quest**  
   
-Quest completion can be automatically handled through incrementing the quest step. However if you wish to manually complete the quest, or force complete, that is, make it complete without finishing the quest steps, then you can call the plug-in command 'Complete Quest' or make a call to $gameSystem.completeQuest(questId). 
+Quest completion can be automatically handled through incrementing the quest step. However if you wish to manually complete the quest, or force complete, that is, make it complete without finishing the quest steps, then you can call the plug-in command 'Complete Quest' or make a call to $gameSystem.completeQuest(questId).   
+  
+  
+### Progression System  
+  
+The progression system is used to track a characters progress throughout the game. Progress in this sense, means their 'Level' and 'Exp Points'. AS the player progresses through the game, they will have to unlock and repeat some scenes a certain amount of times to advance a character to the next level. 
+The leveling system looks like so:
+
+Level | Points Needed to Unlock | Description of Level
+---|--- | ---
+0 | 0 | Base Level for character added to Progression System
+1 | 10 | 
+2 | 20
+3 | 30
+4 | 45 
+5 | 75
