@@ -105,8 +105,8 @@ The leveling system looks like so:
 Level | Points Needed to Unlock | Description of Level
 ---|--- | ---
 0 | 0 | Base Level for character added to Progression System
-1 | 10 | 
-2 | 20
-3 | 30
-4 | 45 
+1 | 10 | Low Level Actions Unlocked
+2 | 20 | Medium Level Actions Unlocked
+3 | 30 | High Level Actions Unlocked
+4 | 45 | Mind Control Unlocked
 5 | 75
