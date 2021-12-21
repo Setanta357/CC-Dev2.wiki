@@ -106,13 +106,15 @@ A XMLHttpRequest will most likely be made to get the contents of the file and lo
 The steps and resolutions arrays will be equal, however, the resolution array will always be started with an empty string. Due to the nature of the displaying program, it will use the current_step to figure out which string to display. Resolution 1 would be the resolution for quest step 0, and so on until the end.  
 However, if a final message is desired upon completion, a field "completion_message" is included.  
   
+As of 12/20/2021 the following features have been drafted up:  
+* Accessing data from quests.json  
+* Allow Quests in json file to be updatable, to allow incremental quest development  
+    * Said update will not affect "current_step", so old saves will still work and maintain progress
+
 Next Development steps include:  
-* Accessing data from quests.json
-* Building Quest List based on Selected Command
+* Building the Quest List based on Selected Command
 * Giving the Quest Description Window a quest object to display
 * Having the Quest Description Window Display the Quest contents
-* Allow Quests in json file to be updatable, to allow incremental quest development
-    * Said update will not affect "current_step", so old saves will still work and maintain progress
 * Set a quest_variable field for each quest to allow further compatibility with Events
 * Allowing parameter defined Font Size
 * Allowing Parameter defined Font Colors for "active", "completed", "completed_steps", "active_step", "activeCmdColor", "completedCmdColor"
