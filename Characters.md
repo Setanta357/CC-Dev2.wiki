@@ -178,3 +178,11 @@ With the exception of the first bust, each of these will also have a "nude" vers
 ## Rose  
 ​
 ## Teresa  
+  
+### Relationship
+Relationship to MC: Teacher  
+  
+### Description  
+Teresa is a very dedicated woman who loves educating young minds. She wants the best for her students, and will do everything she can for them. This devotion to her students has left her love life hanging. At 46 years old, she is divorced and living on alimony and her teacher pay. She can feel really lonely at times, and is one bad day away from going full cat lady.  
+  
+Teresa has a habit of acting like a mother towards her young students, in that she might snap at them one minute, and be really sweet the next. She isn't afraid to be stern, but with a little bit acting she can easily be swayed to help a student in need. 
