@@ -106,7 +106,7 @@ Level | Points Needed to Unlock | Description of Level
 ---|--- | ---
 0 | 0 | Base Level for character added to Progression System
 1 | 10 | Low Level Actions Unlocked
-2 | 20 | Medium Level Actions Unlocked
-3 | 30 | High Level Actions Unlocked
-4 | 45 | Mind Control Unlocked
-5 | 75
+2 | 20 | Medium Level Actions Unlocked, Slight Personality Change
+3 | 30 | High Level Actions Unlocked, Inhibitions Lowered
+4 | 45 | Mind Control Unlocked with Noticeable Personality Changes
+5 | 75 | Final State, Entirely Devoted, Broken
