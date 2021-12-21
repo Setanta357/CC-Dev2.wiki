@@ -7,6 +7,7 @@ A mechanic is any included system in the game. This includes things like the Que
 ## Table of Contents  
 * [Gab Messages](#gab-messages)  
 * [Quest Log](#quest-log)
+* [Progression System](#progression-system)
 
 <hr>  
   
@@ -110,3 +111,18 @@ Level | Points Needed to Unlock | Description of Level
 3 | 30 | High Level Actions Unlocked, Inhibitions Lowered
 4 | 45 | Mind Control Unlocked with Noticeable Personality Changes
 5 | 75 | Final State, Entirely Devoted, Broken
+  
+Data for the Progression System will be created and added to the Game_System object. However, if possible, I would like to connect the progression system to the $gameActors global object instead. Along with levels, the progression will also track Actor Outfits, and Actor States. The list of Actor Outfits and Actor States, as well as an option to connect the outfits to the progression system will be included via Plug-in Parameters.
+  
+**Asset Storage**  
+To ensure proper compatibility with this plug-in ensure that the resources are saved under: ```'actorName'/'outfitName'```
+And for the Busts, ensure that you add the directory for the State as well: ```'actorName'/outfitName'/'actorState'```  
+  
+
+**Actor Outfits**  
+  
+Actor Outfits will be what the character sprite and the bust image wear. For the character bust to be displayed, the Message Busts plug-in will be modded. The character sprite will be updated automatically based on the outfit selected. As the character progresses through the system, their outfit will be automatically updated to match their level. However, there will be an option for the user to set which outfit they prefer manually.
+
+**Actor State**  
+  
+The Actor State will refer to a list of possible states that the character can have. These can be used to have multiple versions of the same bust display. However, it is recommended that even if you are not going to include a State, you save the bust images under ```'actorName'/outfitName'/default```
