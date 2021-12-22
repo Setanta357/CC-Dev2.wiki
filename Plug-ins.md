@@ -8,7 +8,7 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 ## Current Plug-ins
 * [Gab Messages](#setanta-gab-messages)
 * [Quest Log](#setanta-quest-log)  
-// Setanta Progression System  
+* [Setanta Progression System](#setanta-progression-system)  
 // Setanta Status Window  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
@@ -106,16 +106,21 @@ A XMLHttpRequest will most likely be made to get the contents of the file and lo
 The steps and resolutions arrays will be equal, however, the resolution array will always be started with an empty string. Due to the nature of the displaying program, it will use the current_step to figure out which string to display. Resolution 1 would be the resolution for quest step 0, and so on until the end.  
 However, if a final message is desired upon completion, a field "completion_message" is included.  
   
-As of 12/20/2021 the following features have been drafted up:  
-* Accessing data from quests.json  
-* Allow Quests in json file to be updatable, to allow incremental quest development  
-    * Said update will not affect "current_step", so old saves will still work and maintain progress
-
-Next Development steps include:  
-* Building the Quest List based on Selected Command
-* Giving the Quest Description Window a quest object to display
-* Having the Quest Description Window Display the Quest contents
-* Set a quest_variable field for each quest to allow further compatibility with Events
-* Allowing parameter defined Font Size
-* Allowing Parameter defined Font Colors for "active", "completed", "completed_steps", "active_step", "activeCmdColor", "completedCmdColor"
-
+When a user selects either of the Categories: "Active" or "Completed", the left hand window will populate with the selected category's quests. To populate, the windows _data member is cleared, and repopulated in accordance to the Window_CategoryCommand._category value. When the window get's populated, the cursor moves to the first item at index = 0. The user is free to move the cursor up or down. Upon selection, the Description Window, that is the right window, will fill with data pertaining to that quest. The data in _data is the actual quest data, and only the title gets drawn to displayed item. However, all the other data will get displayed in the Description Window.
+  
+When the user selects another quest, the description window will update with the relevant information. On cancel, the window will display a "No Quest Selected" message.  
+  
+The user has access to the Quest log through the Keyboard Command 'Q' or 'pageup'.  
+  
+  
+### Setanta Progression System  
+  
+This is a custom progression system that is independent of the games progression system. a Game_ProgressionSystem object gets added to the Game_System() object on creation. The Progression System will allow for a user to do the following:  
+* Add a Character
+* Add Exp Points to Character
+* Level a Character Up
+* Change Character Outfit
+* Change Character State
+* Add Character Outfit
+* Add Character State  
+  
