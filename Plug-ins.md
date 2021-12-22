@@ -110,7 +110,7 @@ When a user selects either of the Categories: "Active" or "Completed", the left 
   
 When the user selects another quest, the description window will update with the relevant information. On cancel, the window will display a "No Quest Selected" message.  
   
-The user has access to the Quest log through the Keyboard Command 'Q' or 'pageup'.  
+The user has access to the Quest log through the Keyboard Command 'Q' or 'pageup'. This is done by overriding the Game_Map.prototype.update function and including a listener for Input.isKeyPressed('pageup') listener, which in turn calls the Setanta.QL.viewLog() function.
   
   
 ### Setanta Progression System  
