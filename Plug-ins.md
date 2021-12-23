@@ -85,8 +85,8 @@ The Window_Gab class was built on top of the Window_MapName object to make use o
   
 ### Setanta Quest Log  
   
-This is currently in development. It is built on top of the Window_HorzCommand, Window_ItemList, and Window_Base objects. The main scene object is built off of Scene_MenuBase. The quests themselves will be stored in a Quests.json file saved under data folder.  
-A XMLHttpRequest will most likely be made to get the contents of the file and load them into $gameSystem._quests. The $gameSystem._quests object will contain a list of ALL quests, a list of active quests, and a list of completed quests. The quests will have the following structure   
+The Quest Log plug-in is mostly complete. When the game is loaded it will check the Quests.json file saved under the 'data/' directory. The directory and the filename can be changed by a plug-in parameter, but the file type will still have to be a json. The json is formatted as below:  
+  
 ```json
 { 
    "quest_id": "quest_id",
@@ -102,16 +102,35 @@ A XMLHttpRequest will most likely be made to get the contents of the file and lo
    "game_variable": "game_var"
 }
 ```
+  
+The plug-in loads the quests found in this file into a local storage variable called Setanta.QL.quests.  
+Depending on how the game starts, the plug-in will then do 1 of 2 things.
 
-The steps and resolutions arrays will be equal, however, the resolution array will always be started with an empty string. Due to the nature of the displaying program, it will use the current_step to figure out which string to display. Resolution 1 would be the resolution for quest step 0, and so on until the end.  
-However, if a final message is desired upon completion, a field "completion_message" is included.  
+**New Game**  
   
-When a user selects either of the Categories: "Active" or "Completed", the left hand window will populate with the selected category's quests. To populate, the windows _data member is cleared, and repopulated in accordance to the Window_CategoryCommand._category value. When the window get's populated, the cursor moves to the first item at index = 0. The user is free to move the cursor up or down. Upon selection, the Description Window, that is the right window, will fill with data pertaining to that quest. The data in _data is the actual quest data, and only the title gets drawn to displayed item. However, all the other data will get displayed in the Description Window.
+On a new game, the plug-in will then wait until the Game_System object is initialized, then add a field '_quests' which will contain 3 arrays:  
+* quests  
+* active  
+* completed  
+
+Then it will fill the quests array with the Setanta.QL.quests array.  
   
-When the user selects another quest, the description window will update with the relevant information. On cancel, the window will display a "No Quest Selected" message.  
+**Loaded Game**  
   
-The user has access to the Quest log through the Keyboard Command 'Q' or 'pageup'. This is done by overriding the Game_Map.prototype.update function and including a listener for Input.isKeyPressed('pageup') listener, which in turn calls the Setanta.QL.viewLog() function.
+On a loaded game, the plug-in will check the loaded quests against the previously stored quests. If there are differences in any of the fields except the status and current step fields, it will update the stored quests with their updated counter parts, while maintaining the current quest step. IF an update will cause a quest to be 'incomplete', that is the quest_steps value is now larger than the current_step value, it will then move the quest from 'completed' to 'active'
   
+**Display**  
+  
+The display of the plug-in, that is, the quest log itself, contains 3 windows. The top window is the "Category Window" that contains the 'symbols', i.e. Buttons, that denote which list of quests get loaded. When the quest log is loaded, the plug-in 'selects' the first symbol so that it turns the window active. This is to ensure compatibility with touch screen players. 'select' in this context just means the cursor highlights the option, but does not activate it.  
+  
+Below the Category Window resides 2 evenly sized windows, each taking up half of the remaining display, split vertically. On the left is the 'Quest List' window, which will display all the quests in the activated category, on the left is the 'Quest Description' window which will display the contents of a selected quest.  
+  
+The Category Window is based on the Window_HorzCommand class and therefore is able to handle the 'addCommand()' function for each of the commands. The 'Quest List' window is based on the Window_ItemList which allows it to have 'selectable' items. The handlers for both the categories and the quest list window are set in the Scene_QuestLog object upon the respective window creation.  
+  
+Note that the category window is based below the 'helpAreaTop' window, which refers to the bottom of the help button window provided by VizuStellas core plug-in.  
+  
+The quest description window is based on the Window_Base class and gets populated with the quest info that is passed to it by the Scene_QuestLog object. When no quest is passed to it, the window will display a 'No Quest Selected'
+
   
 ### Setanta Progression System  
   
