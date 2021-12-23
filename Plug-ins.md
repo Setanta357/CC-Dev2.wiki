@@ -143,3 +143,10 @@ This is a custom progression system that is independent of the games progression
 * Add Character Outfit
 * Add Character State  
   
+The user can only do these things once an actor has been added to the progression system. If the actor hasn't, nothing will happen. The core aspect of the progression system lays in the levels and outfits. When the character 'levels up' their outfit will automatically be changed to the respective one. However, this is optional, and can be turned off by passing a boolean value of false to the 'levelUp(actor_id, updateOutfit)' function, where updateOutfit is the boolean value.   
+  
+**Party Sprite Update**  
+The other core feature of this plug-in is that it will automatically change any sprites associated with that character when the outfit changes. This is done through the $gameActor object via a $gameActor.actor(actor_id)._characterIndex = 'outfit_index' call.  
+  
+**Event Sprite Update**  
+If this character has sprites used for other events, this plug-in will also change them. To do this, the events in question will need 
