@@ -144,8 +144,39 @@ This is a custom progression system that is independent of the games progression
 * Add Character Outfit
 * Add Character State  
   
-The user can only do these things once an actor has been added to the progression system. If the actor hasn't, nothing will happen. The core aspect of the progression system lays in the levels and outfits. When the character 'levels up' their outfit will automatically be changed to the respective one.
+The user can only do these things once an actor has been added to the progression system. If the actor hasn't, nothing will happen. The core aspect of the progression system lays in the levels and outfits. When the character 'levels up' their outfit will automatically be changed to the respective one.  
   
+Any call made to the progression system for a character that has not been added to the system will result in nothing happening. Note that if you also use the Auto-updating Sprites plug-in the 'addOutfit' function is overridden.  
+  
+The progression system added to the games $gameSystem object via the _progressionSystem object. 
+  
+**Adding a Character**  
+To add a character, you will need their actor_id, but you can also include the maxLevel they can create, and if they have an outfit per level.
+To add the character to the progression system make a call to $gameSystem._progressionSystem.addActor(actor_id, maxLevel, hasLevelOutfits), where max level and hasLevelOutfits are optional. Max Level is a integer while hasLevelOutfits is a boolean.  
+  
+**Adding Exp**  
+To add exp to a character in the system, you need their actor_id and exp points. By default, if the exp points put the character over the point limit for their level, it caps it to the level max.   
+Then you make the call to $gameSystem._progressionSystem.addExp(actor_id, expToAdd);  
+  
+**Leveling Up**  
+By default, characters are not able to level up automatically. A separate call to the level up function will have to be made. This is to prevent bugs from exp exploits that may occur. To level up, the character must have sufficient exp points, then a call to $gameSystem._progressionSystem.levelUp(actor_id, forceLevel) is made. Force level is a boolean used to tell the system that the character can level up even without the necessary exp points.  
+  
+Other functions that work in similar manners are:  
+* addOutift()  
+* addState()  
+* changeOutfit()  
+* changeState()  
+  
+The addOutfit() function here is unique and takes 3 parameters, the actor_id, outfit_name, outfit_index. The index denotes the spot in the outfits array that it will be placed. This is so the user can ensure that outfits are in a prescribed order for any other uses. In this case, the Auto-updating Sprites uses this index to refer to the sprite sheet index. The rest take the actor_id and a string denoting the value being added or changed to. 
+  
+
+Lastly the 'get' functions are as so:  
+* getActor()  
+* getActorOutfit()  
+* getActorState()  
+* getActorLevel()  
+  
+Other get functions are used internally such as getActorIndex and getOutfitIndex respectively.
 ### Auto-updating Sprites  
   
 This plug-in is built off of the Progression System plug-in, and is there for a tier 2 plug in. The Progression System MUST be active for it to work. The functions for Game_ProgressionSystem.prototype.addOutfit and several Game_ActorProgression functions are overridden to work with the the new '_hasSprite' array that gets added and used in the base Game_ActorProgression object.  
