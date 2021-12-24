@@ -9,7 +9,7 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [Gab Messages](#setanta-gab-messages)
 * [Quest Log](#setanta-quest-log)  
 * [Progression System](#setanta-progression-system)  
-* [Auto-Updating Sprites](#auto-updating-sprites)
+* [Auto-Updating Sprites](#auto-updating-sprites)  
 // Setanta Status Window  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
