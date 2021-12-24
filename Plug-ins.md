@@ -9,6 +9,7 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [Gab Messages](#setanta-gab-messages)
 * [Quest Log](#setanta-quest-log)  
 * [Progression System](#setanta-progression-system)  
+* [Auto-Updating Sprites](#auto-updating-sprites)
 // Setanta Status Window  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
@@ -143,10 +144,19 @@ This is a custom progression system that is independent of the games progression
 * Add Character Outfit
 * Add Character State  
   
-The user can only do these things once an actor has been added to the progression system. If the actor hasn't, nothing will happen. The core aspect of the progression system lays in the levels and outfits. When the character 'levels up' their outfit will automatically be changed to the respective one. However, this is optional, and can be turned off by passing a boolean value of false to the 'levelUp(actor_id, updateOutfit)' function, where updateOutfit is the boolean value.   
+The user can only do these things once an actor has been added to the progression system. If the actor hasn't, nothing will happen. The core aspect of the progression system lays in the levels and outfits. When the character 'levels up' their outfit will automatically be changed to the respective one.
   
-**Party Sprite Update**  
-The other core feature of this plug-in is that it will automatically change any sprites associated with that character when the outfit changes. This is done through the $gameActor object via a $gameActor.actor(actor_id)._characterIndex = 'outfit_index' call.  
+### Auto-updating Sprites  
   
-**Event Sprite Update**  
-If this character has sprites used for other events, this plug-in will also change them. To do this, the events in question will need 
+This plug-in is built off of the Progression System plug-in, and is there for a tier 2 plug in. The Progression System MUST be active for it to work. The functions for Game_ProgressionSystem.prototype.addOutfit and several Game_ActorProgression functions are overridden to work with the the new '_hasSprite' array that gets added and used in the base Game_ActorProgression object.  
+  
+The '_hasSprite' array denotes whether there is a respective sprite in the sprite sheet associated with this character that can be used. The index of the outfit in the _outfits array denotes the index of that outfit on the sprite sheet. Ensure that all sprite sheets are set accordingly.
+
+When an outfit is changed, if it is denoted that there is a sprite for it, the corresponding sprites get updated. These sprites are the party sprite, and the event sprites.  
+  
+For the party sprite the $gameActor.actor(actor_id)._characterIndex gets updated to the outfit index, then the $gamePlayer get's refresh.   
+  
+For the Event's to also be updated, data in the $dataMap object gets updated to reflect the new changes to both the _characterIndex, and the _characterName if necessary. To tell the Plug-in which events should be updated, the user will have to enter a string, or strings separated by ',', that denote eventPageNumber_actorId, e.g. 0_2,1_2.  The plugin then loops through all the $dataMap events, and checks the note sections for these strings, and updates their pages '.image' field accordingly. For the events to update in real time, a call to the corresponding $gameMap._events[event_id]'s 'setupPage()' function must be made. However, you can also just do this for all event's if necessary.  
+  
+To ensure the changes are maintained across maps, the Scene_Map.prototype.createDisplayObjects() function is overridden to also include a call to the function that updates the events with the correct sprites.
+ 
