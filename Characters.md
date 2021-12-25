@@ -11,6 +11,26 @@ This page contains all the information of all the characters in the game. Each c
 **Evening** | - | - | - | - | - | - | - 
 **Night** | - | - | - | - | - | - | -  
   
+### General Progression  
+  
+Characters have 5 levels, 6 is you count level 0. Since there is going to a massive amount of characters, the level amount is kept small. Level's 1, 2, and 3 are what I like to call the vanilla levels. These allow the character to lose some inhibition and be willing to do certain things with the MC. They are still mostly themselves, but will feel free-er and dress more provocatively, within reason.
+**Level 1**  
+Level 1 usually doesn't cause noticeable changes in a character, but this may change. In general, this is the grope and HJ phase, where they will let you play with them, but won't go much further with you, because its 'too much'.
+  
+**Level 2**  
+Level 2 there will be some noticeable changes for sure, and in this phase, they are willing to do much more with you, but depending on the character they may or may not do **it**. They will TJ, BJ, Thighs, etc, but generally no penetration. They will also dress surprisingly more provocatively, but still within reason.  
+  
+**Level 3**  
+Level 3 being the last of the vanilla levels unlocks the base actions that most would expect. This being penetration, and after a few exp points, backdoor. At this point, not only is there drastic outfit changes, but also personality changes. If other characters interact with them in this level, they will start to have different reactions, depending on their level. If the other party is lower level, they will be taken aback by this character, if they are on the same level, well, let the naughtiness begin, and if they are actually higher level, this character will be interested in becoming like them, but still slightly reserved. The clothes at this point will resemble those of a lady of the night, but **just** conservative enough to pass for everyday wear. They might also start wearing some makeup, depending on the character.  
+  
+**Level 4**  
+The first non-vanilla level, TBD.  
+  
+**Level 5**  
+The final level, but maybe not final outfit  
+  
+
+  
 
 ## Table of Contents
 * [Badb](#badb)  
