@@ -195,4 +195,18 @@ Teresa has a habit of acting like a mother towards her young students, in that s
 **Afternoon** | Home Shower | Classroom | Classroom | Classroom | Classroom | Principals Office | Home
 **Evening** | Home Kitchen | Home Kitchen | Home Kitchen | Home Kitchen | Home Kitchen | Bar | Bar 
 **Night** | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep  
+   
   
+### Quest Lines  
+  
+**Teacher's Trouble**  
+* Go to school (this causes a cut scene that adds her to the progression system)  
+* Talk to Her in the School Yard  (Complain that Bryce Won't Leave you alone, so she needs to escort you to the bathroom)  
+* Cut scene plays, **Event 1** happens here, Force Level her to level 1, now have access to bathroom escort during lunch  
+* Fight with Bryce on playground, bryce goes to principal, you go to nurse 
+* Talk to nurse Rose, get some details on Teresa.  
+* Find Teresa when she's in public and talk to her, this causes a small scene to play that results in **Event 2**  
+* Get at least 1 in-class scene  
+* Fail a weekly test on friday  
+* Fight with Bryce again, this launches a scene with Teresa where she wants to know what's going wrong with you, this is where you guilt trip her and cast the spell, causing **Event 3**.  
+* **TBD**
