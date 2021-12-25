@@ -13,7 +13,9 @@ This page contains all the information of all the characters in the game. Each c
   
 ### General Progression  
   
-Characters have 5 levels, 6 is you count level 0. Since there is going to a massive amount of characters, the level amount is kept small. Level's 1, 2, and 3 are what I like to call the vanilla levels. These allow the character to lose some inhibition and be willing to do certain things with the MC. They are still mostly themselves, but will feel free-er and dress more provocatively, within reason.
+Characters have 5 levels, 6 is you count level 0. Since there is going to a massive amount of characters, the level amount is kept small. Level's 1, 2, and 3 are what I like to call the vanilla levels. These allow the character to lose some inhibition and be willing to do certain things with the MC. They are still mostly themselves, but will feel free-er and dress more provocatively, within reason.  
+  
+
 **Level 1**  
 Level 1 usually doesn't cause noticeable changes in a character, but this may change. In general, this is the grope and HJ phase, where they will let you play with them, but won't go much further with you, because its 'too much'.
   
