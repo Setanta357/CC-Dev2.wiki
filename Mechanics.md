@@ -116,4 +116,44 @@ The progression system, for most characters, will work in tandem with a set of o
 **Character Images**  
 The progression system allows denotation of outfits and states. An outfit is the outfit the character wears, and the state refers to the effects added to the outfit. For starters, the states include default/wet/white, but may be expanded in the future.  
 Since this mechanic works off of the MessageBustMod, images will be saved following this format:  
-```img/pictures/character_name/outfit/state/numberOfOutfit.png
+```img/pictures/character_name/outfit/state/numberOfFace.png```  
+  
+As a safety measure, each character should also have a set of images saved in the img/pictures directory as so:
+```
+img/pictures/characterName_1.png
+img/pictures/characterName_2.png
+...
+img/pictures/characterName_8.png
+```
+  
+The images are used for characters that aren't in the progression system yet, or ones that don't get added at all.  
+  
+**Adding Characters**  
+For the characters that will get added to the progression system, upon their introduction, or the scene that they first pop up at, they get added to the system and their level gets set to 0. This corresponds with all the default outfits and states as well. The character will only be able to get to 'level 1' once their respective scene plays where the MC casts his first spell on them. In the prologue, this happens almost instantly with Rosaline, but other characters like 'Lisa' get introduced before they get promoted to level 1.  
+In general most characters will have the same amount of max levels and have the sprite outfits to go with the level so you don't need to set those variables on calling the plug-in command to addActor.  
+  
+**Leveling Up**  
+In general, from level 0 to level 1 is going to be done by a force level type of level up call. However, all the other levels will be done using the normal level up call without the force level. To be able to level up, the character will need sufficient exp points, that is, they will need an amount of exp points equivalent to their level cap to be able to level up.  
+  
+**Adding Exp**  
+Since characters need exp to level up, they need a way to get exp. In general, this can be done through actions performed with the character, or when a spell is placed on them. Just to make it no super easy at first, the player can only perform 1 action per time period, and cast 1 spell per day. Each action, depending on the type adds a different amount of exp, this will be determined upon further development, but generally, level 1 actions result in 1 point, level 2 actions are 2 points, level 3 actions are 3 points. After level 3 any actions are still only 3 points. Casting the spell results in 5 points, since these are usually more limited than the actions a user can do in a day.  
+  
+**Outfits**  
+Characters added to the progression system generally have a set of outfits, and these outfits correspond with their given level, that is 0 - 5. Level 0 outfit is their default outfit, and generally, level 1 is the same outfit. Their level outfits will be determined upon asset creation, but as a rule of thumb, level 3 outfits are revealing but still technically socially acceptable. Level 4 and 5 outfits lean to the more extreme sides. This is just a rule of thumb and not absolute, some characters will violate this standard.   
+  
+Along with the character images for these outfits, they will also need the corresponding sprite to go with it. Generally these will be included in the same sprite sheet as their base sprite. The top left sprite set is their default, the next one to the right is level 1, then level 2, then level 3, and the first set of the second row is level 4, and so on. There IS a functionality included with the progression that allows the user to change the base sprite sheet, this may be used to extend a characters potential outfits and states in the future.  
+  
+**States**  
+States refer to the state of the outfit. There are currently 3 planned states, default/wet/white. These states won't be reflected in the sprites, but will be reflected in the outfits. There is a functionality that allows more states to be added later on as well. This will allow certain characters to have states that other characters may not. Depending on the state, this may or may not change the base sprite set used for the character, i have not decided.   
+  
+If for instance, I want to do 'demon transformation' or something, i can have the same outfits but a different base color on a different sprite sheet. If this is the case, special care must be taken when making the mod, or when saving assets. Either the assets will be saved like so:  
+```
+img/picture/characterName_default/outfit/state/number.png
+img/picture/characterName_otherState/outfit/state/number.png
+```  
+  
+Or a split will be made when the plugin calls $gameMessage.faceName() to extract just the character name and nothing else.  
+However, this idea of a base state change may need even more revisions, since the other states can lay on top of the changed base.  
+This will be explored further later.  
+  
+Final Notes: The MC will receive their own progression system. While it is a progression system, it will be independent of this progression system.
