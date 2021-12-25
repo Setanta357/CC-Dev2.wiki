@@ -100,9 +100,8 @@ Quest completion can be automatically handled through incrementing the quest ste
   
 ### Progression System  
   
-The progression system is used to track a characters progress throughout the game. Progress in this sense, means their 'Level' and 'Exp Points'. AS the player progresses through the game, they will have to unlock and repeat some scenes a certain amount of times to advance a character to the next level. 
-The leveling system looks like so:
-
+The Progression System will include multiple plug-ins, the ProgressionSystem, the ProgressionSprites, and the MessageBustMod plug ins. In general, a character that will be able to be leveled up will be added to the progression system. For this project, there are 6 levels, 0 - 5. 0 denotes that they have been added to the system, i.e. the character has been met/introduced. The character will automatically be set to level 1 once their first 'corruption' scene takes place, that is the first time you cast your spell on them. The levels and descriptions are listed below.
+  
 Level | Points Needed to Unlock | Description of Level
 ---|--- | ---
 0 | 0 | Base Level for character added to Progression System
@@ -112,17 +111,9 @@ Level | Points Needed to Unlock | Description of Level
 4 | 45 | Mind Control Unlocked with Noticeable Personality Changes
 5 | 75 | Final State, Entirely Devoted, Broken
   
-Data for the Progression System will be created and added to the Game_System object. However, if possible, I would like to connect the progression system to the $gameActors global object instead. Along with levels, the progression will also track Actor Outfits, and Actor States. The list of Actor Outfits and Actor States, as well as an option to connect the outfits to the progression system will be included via Plug-in Parameters.
+The progression system, for most characters, will work in tandem with a set of outfits the character can be put into. Most characters will have an outfit based on their level, and when added to the progression system, it can be noted that they have 'level outfits'. For the characters with level outfits, they will not only need the respective character images, but also the sprites on the sprite sheet. In order the spritesheet will go from 0 or 'default', 1 'level 1', 2 'level 2', 3 'level 3', then on the second row 4 'level 4', 5 'level 5'. I am currently unaware of the largest size the sprite sheet is allowed to be, so for now its capped at 8 sprite sets.  
   
-**Asset Storage**  
-To ensure proper compatibility with this plug-in ensure that the resources are saved under: ```'actorName'/'outfitName'```
-And for the Busts, ensure that you add the directory for the State as well: ```'actorName'/outfitName'/'actorState'```  
-  
-
-**Actor Outfits**  
-  
-Actor Outfits will be what the character sprite and the bust image wear. For the character bust to be displayed, the Message Busts plug-in will be modded. The character sprite will be updated automatically based on the outfit selected. As the character progresses through the system, their outfit will be automatically updated to match their level. However, there will be an option for the user to set which outfit they prefer manually.
-
-**Actor State**  
-  
-The Actor State will refer to a list of possible states that the character can have. These can be used to have multiple versions of the same bust display. However, it is recommended that even if you are not going to include a State, you save the bust images under ```'actorName'/outfitName'/default```
+**Character Images**  
+The progression system allows denotation of outfits and states. An outfit is the outfit the character wears, and the state refers to the effects added to the outfit. For starters, the states include default/wet/white, but may be expanded in the future.  
+Since this mechanic works off of the MessageBustMod, images will be saved following this format:  
+```img/pictures/character_name/outfit/state/numberOfOutfit.png
