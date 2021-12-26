@@ -192,7 +192,12 @@ With the exception of the first bust, each of these will also have a "nude" vers
 
 ## Dorothy  
 ### Relationship  
-### Description 
+  
+Relationship to MC: Librarian  
+  
+### Description  
+  
+Dorothy is your typical uptight stickler. She enjoys her peace and quiet, and is rather old school. She is constantly bothered by the younger generations lack of respect and tact. She has a noticeable mood change whenever someone young shows manners. She doesn't show it, but she has a wild side, and a history with the school nurse Rose. In her younger days she was rather adventurous, and has a soft spot for people of the same nature. While she doesn't show it outright, she will 'take them under her wing' by covertly giving them advice and tips.
   
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
