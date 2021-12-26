@@ -202,13 +202,14 @@ Dorothy is your typical uptight stickler. She enjoys her peace and quiet, and is
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
 ---|---|---|---|---|---|---|---
-**Morning** | - | - | - | - | - | - | - 
-**Noon** | - | - | - | - | - | - | - 
-**Afternoon** | - | - | - | - | - | - | - 
+**Morning** | - | Library | Library | Library | Library | Library | - 
+**Noon** | - | Library | Library | Library | Library | Library | - 
+**Afternoon** | - | Library | Library | Library | Library | Library | - 
 **Evening** | - | - | - | - | - | - | - 
-**Night** | - | - | - | - | - | - | -  
+**Night** | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep  
    
 ### Quest Lines  
+**Dorothy's Downfall**
   
 ## Freya  
 ### Relationship  
