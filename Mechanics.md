@@ -8,6 +8,7 @@ A mechanic is any included system in the game. This includes things like the Que
 * [Gab Messages](#gab-messages)  
 * [Quest Log](#quest-log)
 * [Progression System](#progression-system)
+* [Character Busts](#character-busts)  
 
 <hr>  
   
@@ -156,4 +157,48 @@ Or a split will be made when the plugin calls $gameMessage.faceName() to extract
 However, this idea of a base state change may need even more revisions, since the other states can lay on top of the changed base.  
 This will be explored further later.  
   
-Final Notes: The MC will receive their own progression system. While it is a progression system, it will be independent of this progression system.
+Final Notes: The MC will receive their own progression system. While it is a progression system, it will be independent of this progression system.  
+  
+  
+### Character Busts  
+  
+Many people are familiar with 'Galvs_MessageBustsMZ'. It works by using the 'Face' file name of the message window, and pulling up a picture from img/pictures/faceName_faceIndex.png  
+  
+The Message Bust Mod implemented with this game keeps this functionality, but also includes bust images that correspond to an actors outfit.  
+To have this mod work, you will NEED the Setanta Progression System.  
+  
+The first thing you need to do, is fill in the 'Actors' param of the plug-in with all of the actors in your progression system. Ensure they are in order according to their respective actor_id's. Fill in the first element with 'none'. It must be a comma separated list with no spaces. The actors name may have a space between names, but not before or after the name as a whole. e.g. "none,Reid,Priscilla,Marv,Mara Kahn".  
+  
+This plug-in works by grabbing the Characters assigned 'Face' sheet to build the file path. This allows you to change the characters face image, if say you change their 'base' to another value. For example, you have Reid's Face file as Reid_Base, but you want to change it to Reid_Dark, all you have to do is reassign Reids face image elsewhere. This plugin will automatically pick that value up. Then, this plug-in uses the progression system to access the actors Outfit and their State.  
+  
+For Each outfit you add to a character, and the level outfits, if they are enabled, you must have the directories for them in img/pictures.  
+Example:  
+Say you have the following:  
+reid.outfits == ['default', 'level 1', 'level 2', 'level 3']  
+reid.states == ['default', 'damaged']  
+  
+Then in images, you must have the following:  
+```
+img/pictures/reid/default/default/[1..6].png
+                         /damaged/1..6].png
+                 /level 1/default/[1..6].png
+                         /damaged/1..6].png
+                 /level 2/default/[1..6].png
+                         /damaged/1..6].png
+                 /level 3/default/[1..6].png
+                         /damaged/1..6].png
+```
+  
+If you are using the Auto-updating sprites addition to the plug-in, you should also have the following spritesheet set as the actors sprite: ```reid.png```  
+  
+If you have different bases, like mentioned above, rename the directories above like so:  
+Say you have reid_base, and reid_dark, then you will need:  
+```
+img/pictures/reid_base/default/default/[1..6].png
+                              /damaged/1..6].png
+...
+img/pictures/reid_dark/default/default/[1..6].png
+                              /damaged/1..6].png  
+```  
+  
+And the corresponding sprite sheets: ```reid_base.png``` and ```reid_dark.png```
