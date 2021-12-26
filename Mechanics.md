@@ -174,9 +174,10 @@ This plug-in works by grabbing the Characters assigned 'Face' sheet to build the
 For Each outfit you add to a character, and the level outfits, if they are enabled, you must have the directories for them in img/pictures.  
 Example:  
 Say you have the following:  
+```
 reid.outfits == ['default', 'level 1', 'level 2', 'level 3']  
 reid.states == ['default', 'damaged']  
-  
+```  
 Then in images, you must have the following:  
 ```
 img/pictures/reid/default/default/[1..6].png
@@ -201,4 +202,6 @@ img/pictures/reid_dark/default/default/[1..6].png
                               /damaged/1..6].png  
 ```  
   
-And the corresponding sprite sheets: ```reid_base.png``` and ```reid_dark.png```
+And the corresponding sprite sheets: ```reid_base.png``` and ```reid_dark.png```  
+  
+**IFF YOU ADD AN OUTFIT VIA THE ADD OUTFIT COMMAND, MAKE SURE YOU HAVE IT INCLUDED IN YOUR BUST FILE SYSTEM**
