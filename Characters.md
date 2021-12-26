@@ -226,7 +226,17 @@ Dorothy is your typical uptight stickler. She enjoys her peace and quiet, and is
         2. Rose is Level 3, Rose is Sultry and Flirty   
         3. Rose is Level 4+, Rose takes the Lead and Teaches Dorothy  
 * TBD
-
+  
+### Other  
+** Debauchery Classes**  
+Once Dorothy is Level 2, she will now offer classes to students where she teaches them etiquette. Similar to Finishing school, she teaches students how to be proper. As her level increases, the content of her lessons become increasingly depraved.  
+1st Classes: Dorothy imposes that a woman should dress conservatively, but showing off just enough to capture attention. That they should be kind to any guy that gives them attention, even if they don't like it.  
+  
+2nd Classes: Dorothy imposes a more exposing uniform, and that women should never hide their bodies away. She teaches them how to keep a mans attention, and that they should always listen to the men, and should never turn down their advances.  
+  
+3rd Classes: Dorothy imposes a nearly fully exposing uniform. Teaches the students that their own desires should always come second. They should let men have their way with them, and anything less is punishable by her.  
+  
+Final Classes: Dorothy imposes that they should always be exposed and easy to access. She dictates that they should always serve the male population, and that it is their duty to please ANY peen, regardless of who it belongs to. She emphasizes that a woman's role in life to be a play thing, and that they should abandon any thoughts otherwise.
   
 ## Freya  
 ### Relationship  
