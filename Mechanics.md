@@ -181,13 +181,13 @@ reid.states == ['default', 'damaged']
 Then in images, you must have the following:  
 ```
 img/pictures/reid/default/default/[1..6].png
-                         /damaged/1..6].png
+                         /damaged/[1..6].png
                  /level 1/default/[1..6].png
-                         /damaged/1..6].png
+                         /damaged/[1..6].png
                  /level 2/default/[1..6].png
-                         /damaged/1..6].png
+                         /damaged/[1..6].png
                  /level 3/default/[1..6].png
-                         /damaged/1..6].png
+                         /damaged/[1..6].png
 ```
   
 If you are using the Auto-updating sprites addition to the plug-in, you should also have the following spritesheet set as the actors sprite: ```reid.png```  
@@ -196,10 +196,10 @@ If you have different bases, like mentioned above, rename the directories above 
 Say you have reid_base, and reid_dark, then you will need:  
 ```
 img/pictures/reid_base/default/default/[1..6].png
-                              /damaged/1..6].png
+                              /damaged/[1..6].png
 ...
 img/pictures/reid_dark/default/default/[1..6].png
-                              /damaged/1..6].png  
+                              /damaged/[1..6].png  
 ```  
   
 And the corresponding sprite sheets: ```reid_base.png``` and ```reid_dark.png```  
