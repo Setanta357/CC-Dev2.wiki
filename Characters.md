@@ -228,7 +228,7 @@ Dorothy is your typical uptight stickler. She enjoys her peace and quiet, and is
 * TBD
   
 ### Other  
-** Debauchery Classes**  
+**Debauchery Classes**  
 Once Dorothy is Level 2, she will now offer classes to students where she teaches them etiquette. Similar to Finishing school, she teaches students how to be proper. As her level increases, the content of her lessons become increasingly depraved.  
 1st Classes: Dorothy imposes that a woman should dress conservatively, but showing off just enough to capture attention. That they should be kind to any guy that gives them attention, even if they don't like it.  
   
