@@ -10,6 +10,8 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [Quest Log](#setanta-quest-log)  
 * [Progression System](#setanta-progression-system)  
 * [Auto-Updating Sprites](#auto-updating-sprites)  
+* [Galv Message Busts](#galv's-message-busts)
+* [Bust Mod](#bust-mod)
 // Setanta Status Window  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
@@ -190,4 +192,8 @@ For the party sprite the $gameActor.actor(actor_id)._characterIndex gets updated
 For the Event's to also be updated, data in the $dataMap object gets updated to reflect the new changes to both the _characterIndex, and the _characterName if necessary. To tell the Plug-in which events should be updated, the user will have to enter a string, or strings separated by ',', that denote eventPageNumber_actorId, e.g. 0_2,1_2.  The plugin then loops through all the $dataMap events, and checks the note sections for these strings, and updates their pages '.image' field accordingly. For the events to update in real time, a call to the corresponding $gameMap._events[event_id]'s 'setupPage()' function must be made. However, you can also just do this for all event's if necessary.  
   
 To ensure the changes are maintained across maps, the Scene_Map.prototype.createDisplayObjects() function is overridden to also include a call to the function that updates the events with the correct sprites.
- 
+   
+  
+### Galv's Message Busts  
+  
+### Bust Mod
