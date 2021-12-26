@@ -157,6 +157,16 @@ Or a split will be made when the plugin calls $gameMessage.faceName() to extract
 However, this idea of a base state change may need even more revisions, since the other states can lay on top of the changed base.  
 This will be explored further later.  
   
+  
+**Character Sprites**  
+  
+The Progression System includes a feature to change the character sprites when their outfits are updated. There is ALSO a feature to change their base sprite set.  
+  
+When changing an outfit, the index of the outfit in the outfits array corresponds to the index of the outfit on the characters spritesheet. For instance, the default outfit is at index 0 in the array, and therefore index 0 of the sprite sheet should reflect this outfit. If you have level outfits, then 'Level 1' is index 1, and thus the Level 1 sprite is index 1 on the sprite sheet.  When the outfit is change, the sprites are updated.  
+  
+If you want to change the characters 'base' or associated sprite sheet, you should have another spritesheet with just as many sprite sets on it, but visually modified to your parameters. The base sheet can be changed through 'setActorSpriteName' which will change the save spritesheet name to whatever you passed to it. This value is used when updating sprites, and message busts if the mod is activated.  
+  
+If the character is in your party, their sprite will be updated without an issue. However, if you have events that use a characters sprite, you will have to fill in the notes section of that event with the corresponding values: pageNumber_actorId, for every page in that event. This is a comma separated list, and the pageNumber and actorId values are numbers separated by '_'. The pages start at 0, so the for first page with actor_id = 2, you would enter in 0_2, and if there was a second page with the same character, then the entire entry would be 0_2,1_2.
 Final Notes: The MC will receive their own progression system. While it is a progression system, it will be independent of this progression system.  
   
   
@@ -166,6 +176,8 @@ Many people are familiar with 'Galvs_MessageBustsMZ'. It works by using the 'Fac
   
 The Message Bust Mod implemented with this game keeps this functionality, but also includes bust images that correspond to an actors outfit.  
 To have this mod work, you will NEED the Setanta Progression System.  
+  
+For characters **NOT** in the progression system, or characters that are, but have not been added yet, make sure you have the normal set of images to comply with Galv's Message Busts.
   
 The first thing you need to do, is fill in the 'Actors' param of the plug-in with all of the actors in your progression system. Ensure they are in order according to their respective actor_id's. Fill in the first element with 'none'. It must be a comma separated list with no spaces. The actors name may have a space between names, but not before or after the name as a whole. e.g. "none,Reid,Priscilla,Marv,Mara Kahn".  
   
