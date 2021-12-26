@@ -209,7 +209,7 @@ Dorothy is your typical uptight stickler. She enjoys her peace and quiet, and is
 **Night** | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep  
    
 ### Quest Lines  
-**Dorothy's Downfall**
+**Dorothy's Debauchery**
   
 ## Freya  
 ### Relationship  
