@@ -53,7 +53,20 @@ The final level, but maybe not final outfit
 <hr>  
 
 ## Badb  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Christine  
 
 ### Relationship  
@@ -178,30 +191,177 @@ The MC will have multiple busts. The first will be the Prologue Bust where he is
 With the exception of the first bust, each of these will also have a "nude" version to illustrate when the MC is undressed.
 
 ## Dorothy  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Freya  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Gaby  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Jenny  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Jessica  
-​  
-## Lisa    
-​  
+​
+### Relationship  
+  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
+## Lisa  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Maria  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Morrigan  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Nemain  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Rosaline  
-​  
+### Relationship  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Rose  
 ​
+### Relationship  
+  
+### Description 
+  
+### Locations     
+--- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
+---|---|---|---|---|---|---|---
+**Morning** | - | - | - | - | - | - | - 
+**Noon** | - | - | - | - | - | - | - 
+**Afternoon** | - | - | - | - | - | - | - 
+**Evening** | - | - | - | - | - | - | - 
+**Night** | - | - | - | - | - | - | -  
+   
+### Quest Lines  
+  
 ## Teresa  
   
-### Relationship
+### Relationship  
 Relationship to MC: Teacher  
   
 ### Description  
