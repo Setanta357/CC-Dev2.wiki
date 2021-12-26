@@ -229,7 +229,8 @@ Dorothy is your typical uptight stickler. She enjoys her peace and quiet, and is
   
 ### Other  
 **Debauchery Classes**  
-Once Dorothy is Level 2, she will now offer classes to students where she teaches them etiquette. Similar to Finishing school, she teaches students how to be proper. As her level increases, the content of her lessons become increasingly depraved.  
+Once Dorothy is Level 2, she will now offer classes to students where she teaches them etiquette. Similar to Finishing school, she teaches students how to be proper. As her level increases, the content of her lessons become increasingly depraved. These occur in the afternoon, once class has completed for the day.  
+
 1st Classes (Dorothy Level 2): Dorothy imposes that a woman should dress conservatively, but showing off just enough to capture attention. That they should be kind to any guy that gives them attention, even if they don't like it.  
   
 2nd Classes (Dorothy Level 3): Dorothy imposes a more exposing uniform, and that women should never hide their bodies away. She teaches them how to keep a mans attention, and that they should always listen to the men, and should never turn down their advances.  
@@ -425,3 +426,8 @@ Teresa has a habit of acting like a mother towards her young students, in that s
 * Fail a weekly test on friday  
 * Fight with Bryce again, this launches a scene with Teresa where she wants to know what's going wrong with you, this is where you guilt trip her and cast the spell, causing **Event 3**.  
 * **TBD**
+  
+**Other**  
+  
+**Class**  
+Every weekday, monday through friday, classes are available with Teresa. Up to level 3, these are normal classes. You can attend a class starting at 'Morning' and on starting at 'Noon'. At 'Noon' time, the player has the optional to walk around the school building, as this indicates recess. As indicated by the Locations above, she is on the playground at noon. Once Teresa is level 2 and up, during the classes you can request services from Teresa, either secretly at your desk, or in the restroom. At level 4, her classes become much different, as she starts teaching about adult fun. At level 4 and up you can request 'in-class' services and she will not make an attempt to hide it. At level 5 her classes are no longer 'classes'. The player will be given the option to keep her to themselves or share with the class.
