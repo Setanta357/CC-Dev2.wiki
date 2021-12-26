@@ -209,7 +209,24 @@ Dorothy is your typical uptight stickler. She enjoys her peace and quiet, and is
 **Night** | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep  
    
 ### Quest Lines  
-**Dorothy's Debauchery**
+**Dorothy's Debauchery**  
+* After prologue, talk to her in library  
+* Talk to rose to find out more information on Dorothy, find out about her thing about manners
+* Go back to library talk to her again
+    * During the convo, a mix between good/bad manners catches her off guard, you use this to cast 1 spell, causing **Event 1**   
+* Talk to her again the next day, ask about 'teaching students' manners  
+* Bring her a student  
+    * If you have a high enough level, this will cause **Event 2**  
+    * On Successful completion of this event, you unlock 'Dorothy's Finishing School Lessons'  
+* Talk to Dorothy again, where she let's slip something about Rose  
+* Go talk to Rose and learn more about her and Dorothy. This will only work if Rose's Level is high enough, being level 2 at minimum  
+* Bring Rose to Dorothy, this causes **Event 3**  
+    * Depending on Rose's Level, 1 of several variations of this scene will play:   
+        1. Rose is Level 2, Rose is excited and slightly hopeful, and willing   
+        2. Rose is Level 3, Rose is Sultry and Flirty   
+        3. Rose is Level 4+, Rose takes the Lead and Teaches Dorothy  
+* TBD
+
   
 ## Freya  
 ### Relationship  
