@@ -410,7 +410,8 @@ Rose is friendly with the MC, she sees him often because of the amount of time B
     * In the office, give her the book and apologize, then cast spell, this causes **Event 2**  
 * Go to class in the morning  
     * During class, ask to be excused to go to the nurse's office (this teleports the MC to the Nurse's office)  
-
+* Talk to Rose, this causes **Event 3**  
+* TBD  
   
 ## Teresa  
   
