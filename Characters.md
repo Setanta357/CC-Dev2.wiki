@@ -285,10 +285,13 @@ Final Classes (Dorothy Level 5): Dorothy imposes that they should always be expo
 ### Quest Lines  
   
 ## Jessica  
-​
 ### Relationship  
-  
+Jessica is the woman the MC tried to save before he got killed. She still looks the same even after the MC was revived....why?  
 ### Description 
+Jessica is a bit of a mystery, shes cold to the MC when they meet, but she seemed completely terrified in the future. The MC notices that she looks the exact same NOW as she did in the future. All of MC's advances are completely negated as well. The MC will sometimes find her with another person 'John' who she seems to be very head over heels for, and is the complete opposite to the cold and cruel person she normally seems like.  
+  
+### Backstory  
+Jessica had a very normal childhood, and every chance to make friends and be happy. In highschool, she got a boyfriend, but he moved away, but they still tried to maintain long distance. This didn't work to well for her, and she found herself craving the attention of someone else closer by. She had a witchcraft phase during this time, she didn't truly believe in it, but it made her feel like she had 'some' control over what was happening in her life. Feeling overwhelmed by having to choose between men, she tried to 'make a deal with the devil' to have both. Unbeknownst to her, a certain goddess (nemain) received the signal from this spell. Nemain decided to have a little fun with it, instead of granting her wish, instead Nemain made sure that both men would leave her. Jessica was then feeling great despair, and tried to unalive herself, but Nemain decided the imbue Jessica with immortality and eternal youth. Under Nemains influence, Jessica would generally be unaffected by other magic. Sometime after all this, Nemain makes contact with Jessica and explains the situation to her. Nemain warns Jessica of the dangers of messing with the magic arts she knows nothing about, and that since she tried to forfeit her life, it now belongs to Nemain. Some time passes, and Jessica meets 'John' around the same time the MC gets reincarnated back into his younger self. Jessica falls head over heels for John, but gives everyone else the same cold treatment. Jessica feels disdain towards Nemain, but makes no attempts at subterfuge as she knows the futile.  
   
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
@@ -303,19 +306,50 @@ Final Classes (Dorothy Level 5): Dorothy imposes that they should always be expo
   
 ## Lisa  
 ### Relationship  
-### Description 
+She is the founder, CEO, and Owner of tECHIE'S. Also she is Bryce's mother.  
+
+### Description  
+Lisa is the definition of uptight girlboss. She feels that just because she's a woman she has to be a complete cunt to get by in a mans world. She out as if she has something to prove. She's cold, calculating, and brutal when she has to be. She does however, make it a point to make a good first impression, and never intends to make immediate enemies with someone. She is very clever, and uses every tool at her disposal to get information on those around her. She is also a strict and stern parent, who wishes her son to grow up and take over the business. She's not abusive to Bryce, but she isn't warm either and tends to keep him at arms length. Being the owner of a business, Lisa does have a substantial amount of money and makes a very comfortable living, but she tends not to over-indulge.  
   
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
 ---|---|---|---|---|---|---|---
-**Morning** | - | - | - | - | - | - | - 
-**Noon** | - | - | - | - | - | - | - 
-**Afternoon** | - | - | - | - | - | - | - 
-**Evening** | - | - | - | - | - | - | - 
-**Night** | - | - | - | - | - | - | -  
+**Morning** | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | - 
+**Noon** | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | - 
+**Afternoon** | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | tECHIE'S | - 
+**Evening** | tECHIE'S | Home | Home | Home | Home | Home | - 
+**Night** | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep  
    
 ### Quest Lines  
-  
+
+**Notes:** Lisa's quest line serves as a Revenge Plot against Bryce for making his life hell. Between the bullying, and stealing Gaby, the MC is highly motivated to make Bryce suffer, and what better way than to take his mom.
+**Revenge is a dish best served on her knees*  
+* After fighting with Bryce, talk to her by the Principals office.  
+* Apologize for fighting with Bryce, and offer to work for her  
+* Go to tECHIE'S in the afternoon and 'work'  
+* On the third working day a scene will play
+    * Lisa has to leave the office in a rush, and leaves her office door unlocked  
+    * MC takes this chance and sneaks into her office. The MC has the option to try to log into her computer, open the safe, or take the spare key  
+    * The MC will need to do 2 things before leaving: find a bottle of wine, and find the spare key.  
+* After getting the Key, MC needs to buy the wine (Ask Mom to buy it as a gift, unless shopkeep is corrupted)  
+* Give bottle to Lisa in the Morning
+* Come back in the afternoon and use the Key to go into her office where she is found to be buzzed  
+    * This causes *Event 1* to happen, and now you have free access to her office   
+* After a couple days, during working in the afternoon a scene plays where Bryce comes to the office and runs into you  
+    * You are given the option to 1.be the bigger man or 2. Start the fight
+    * Either choice doesn't make much difference, it just determines which version of the next scene plays out.  
+        * Scene 1: 'Be the Bigger Man', Lisa comes out of her office to stop the fight, and berates Bryce for provoking you. She sends him to go            wait in her office, and she comes with you to the restroom to help clean you off. While shes distracted you cast the spell causing **Event 2**  
+        * Scene 2: 'Start the Fight', Lisa comes out of the office is mad at both of you. She berates Bryce for not being the better man, and turns to you and says shes disappointed in you. She takes you into her office where she starts to ask 'Why shouldn't I fire you right now and sue you for assault. While she's berating you, you get angry and with a burst of power, you overwhelm her with your spell, this causes **Event 2 Special**  
+* After event 2, Lisa now has a much softer attitude with you, and a harsher one with bryce. Whenever you have an issue with bryce, she will 'apologize' for him. This also goes for when she shows up at the school.  
+* When she is ready to level up, invite her to dinner.  
+    * She accepts and comes over with Bryce. While dinner is being prepared offer Lisa a Glass of wine and accidentally spill it on her.
+    * Take her to the upstairs bath room to get cleaned up. While she's undressed in the bathroom get a bj. During the BJ, Bryce comes and knocks on the door.
+    * This causes Lisa to panic slightly, and the MC takes this chance to cast his spell on her, causing **Event 3**.
+    * If no spells are available, she panics, cleans up and rushes out.
+* Lisa's attitude becomes much more accepting and praising of you, while she starts to become hateful towards bryce.
+* TBD  
+
+
 ## Maria  
 ### Relationship  
 ### Description 
