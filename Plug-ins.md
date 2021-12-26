@@ -10,8 +10,8 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [Quest Log](#setanta-quest-log)  
 * [Progression System](#setanta-progression-system)  
 * [Auto-Updating Sprites](#auto-updating-sprites)  
-* [Galv Message Busts](#galv's-message-busts)
-* [Bust Mod](#bust-mod)
+* [Galv Message Busts](#galvs-message-busts)  
+* [Bust Mod](#bust-mod)  
 // Setanta Status Window  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
@@ -196,4 +196,5 @@ To ensure the changes are maintained across maps, the Scene_Map.prototype.create
   
 ### Galv's Message Busts  
   
+Galv's Message Busts works on the select 'Face' for the message window, and pulls up the corresponding image from img/pictures. It uses the index of the face from the face sheet 'Face' to select the corresponding 'actorName_indexNumber'
 ### Bust Mod
