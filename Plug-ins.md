@@ -196,5 +196,27 @@ To ensure the changes are maintained across maps, the Scene_Map.prototype.create
   
 ### Galv's Message Busts  
   
-Galv's Message Busts works on the select 'Face' for the message window, and pulls up the corresponding image from img/pictures. It uses the index of the face from the face sheet 'Face' to select the corresponding 'actorName_indexNumber'
-### Bust Mod
+Galv's Message Busts works on the select 'Face' for the message window, and pulls up the corresponding image from img/pictures. It uses the index of the face from the face sheet 'Face' to select the corresponding 'actorName_indexNumber'  
+  
+
+### Bust Mod  
+  
+The bust mod extends Galv's Message Busts and works off of the Auto-updating Sprites plug-in. 
+The Auto-updating Sprites plug-in works off of outfits, states, and spritesheet names being added to the progression system, then updating the visible sprites when the change is made. When the values are changed, they are saved in the Progression System AND the $gameActors object. 
+  
+Because of this, when a text window is made, due to Galv's mod, it will look up the Bust image that correlates to the face selected. For this mod however, it changes the parameters of what and where the Message Bust System looks.  
+  
+By default, if an actor isn't in the progression system, then the Message Bust plug-in works like normal. However, if they are in the progression system, then it does the following:  
+1. Gets the character name from the Face image used
+2. Uses the name to get the actor_id
+3. Uses the actor_id to find the progression system Actor
+4. Gets the Actor spritesheet name
+5. Gets the Actors Outfit
+6. Gets the Actors State
+7. Builds the Bust filepath as so: ```spriteSheetName/outfitName/actorState/faceIndex.png```  
+  
+It also changes the condition that the Message Busts plug-in uses to check to see if the sprite has changed. Normally it uses $gameMessage.faceName() + '_' $gameMessage.faceIndex() to check.However, now, if is determined the character is in the progression system it will rebuild the filepath from before and check if it is the same. This avoids the hundreds of repeated calls during the update calls for $gameMessage.  
+  
+Using the sprite sheet as the reference for the filepath allows further compatibility with the Sprites plug-in, and prevent's issues with having to have multiple 'face' files. The 'Face' file can still be named as the character is named.  
+  
+To ensure the Mod works with your characters, ensure the parameter for 'Actors' is filled in with the names of the face images you use. Keep a standard, i.e. make sure if you name a Face file with an uppercase, all your other files follow that format, AND that the name you enter into the parameter is also uppercase. The 'Actors' parameter is array based, so ensure you fill in the zero index with a throw away name. Order your Actors appropriately by actor_id.
