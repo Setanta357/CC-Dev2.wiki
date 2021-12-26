@@ -377,21 +377,40 @@ Final Classes (Dorothy Level 5): Dorothy imposes that they should always be expo
 ### Quest Lines  
   
 ## Rose  
-​
 ### Relationship  
-  
+Rose is the School Nurse.  
+
 ### Description 
+Rose is friendly with the MC, she sees him often because of the amount of time Bryce bullies him. She can be a bit loud mouthed when shes getting annoyed, and is prone to frustration. In her personal time, she is very 'explorative' and has a wild side that she doesn't express at school. Sometimes her demeanor can come off as childish when shes enraptured by something. She has a sort of 'student-and-teacher' relationship with Dorothy (The librarian). In the introductory quest, the MC is sent to retrieve a book for her from the library, if the player decides to read it, they will know it was an erotic fiction book. She gets flattered when the MC flirts with her, and is easily swayed.  
   
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
 ---|---|---|---|---|---|---|---
-**Morning** | - | - | - | - | - | - | - 
-**Noon** | - | - | - | - | - | - | - 
-**Afternoon** | - | - | - | - | - | - | - 
+**Morning** | - | Nurse's Office | Nurse's Office | Nurse's Office | Nurse's Office | Nurse's Office | - 
+**Noon** | - | Nurse's Office | Nurse's Office | Nurse's Office | Nurse's Office | Nurse's Office | - 
+**Afternoon** | - | Nurse's Office | Library | Nurse's Office | Library | Nurse's Office | - 
 **Evening** | - | - | - | - | - | - | - 
-**Night** | - | - | - | - | - | - | -  
+**Night** | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep  
    
 ### Quest Lines  
+  
+**Notes:** The nurse's office is not usually accessible to the MC until Rose is Level 2. Until the MC needs a reason to be sent to the nurse's office.  
+
+**Naughty Nurse**  
+* Start a fight with Bryce at lunch (He pushes you down, so you go to the nurses office)  
+* Talk to Rose about the Book  
+    * She gets flustered by the MC's flirting and questions about the literature, then the MC casts his spell, this causes **Event 1**
+    * Fighting with Bryce is repeatable to go to the nurse if the player wants to/have to.  
+* Talk to Rose when she is in the library with Dorothy  
+* Talk to Rose in the Nurse's office again  
+    * She elaborates about her relationship with Dorothy, and the MC pushes harder but Rose get's flustered and kicks him out  
+* Talk to Dorothy and find out what to get rose to be forgiven (She mentions the title of a book)
+* Buy her the book
+* Get sent back to the Nurse's Office
+    * In the office, give her the book and apologize, then cast spell, this causes **Event 2**  
+* Go to class in the morning  
+    * During class, ask to be excused to go to the nurse's office (this teleports the MC to the Nurse's office)  
+
   
 ## Teresa  
   
