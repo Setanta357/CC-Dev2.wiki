@@ -31,6 +31,8 @@ Progression System | SetantaProgressionSystem.js | None/Me | js/plugins
 Quest Log | SetantaQuestLog.js | None/Me | js/plugins
 Message Busts | GALV_MessageBustsMZ.js | Galv | js/plugins
 Character Bust Mod | SetantaMessageBustMod.js | Me/Galv | js/plugins
+VN Choices | GALV_VisualNovelChoicesMZ.js | Galv | js/plugins
+Disabled Choice Conditions | HIME_DisabledChoiceConditions.js | HIME | js/plugins
 
 <hr>
 
