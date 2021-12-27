@@ -33,6 +33,7 @@ Message Busts | GALV_MessageBustsMZ.js | Galv | js/plugins
 Character Bust Mod | SetantaMessageBustMod.js | Me/Galv | js/plugins
 VN Choices | GALV_VisualNovelChoicesMZ.js | Galv | js/plugins
 Disabled Choice Conditions | HIME_DisabledChoiceConditions.js | HIME | js/plugins
+Hidden Choice Conditions | HIME_HiddenChoiceConditions.js | HIME | js/plugins
 
 <hr>
 
