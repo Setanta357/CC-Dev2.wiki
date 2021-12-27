@@ -27,6 +27,11 @@ Description | Filename | Credit | Location
 Description | Filename | Credit | Location
 ---|---|---|---
 Gab Message Window | SetantaGabMessages.js | None/Me | js/plugins
+Progression System | SetantaProgressionSystem.js | None/Me | js/plugins
+Quest Log | SetantaQuestLog.js | None/Me | js/plugins
+Message Busts | GALV_MessageBustsMZ.js | Galv | js/plugins
+Character Bust Mod | SetantaMessageBustMod.js | Me/Galv | js/plugins
+
 <hr>
 
 ### Sprite Sheets
