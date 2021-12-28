@@ -264,3 +264,31 @@ m is month (1 = March, ..., 10 = December, 11 = Jan, 12 = Feb) Treat Jan & Feb a
 C is century (1987 has C = 19)  
 Y is year (1987 has Y = 87 except Y = 86 for Jan & Feb)  
 W is week day (0 = Sunday, ..., 6 = Saturday)  
+  
+Here is a potential implementation:  
+```js
+let isLeapYear = function(year){ 
+    if(year % 100 == 0){
+        return year % 400 == 0;
+    }
+     return (year % 4 == 0);
+} 
+
+
+let getDayOfWeek = function(day, month, year) {
+    let months = ["", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December", "January", "February"];
+    let monthCode = [0, 3, 6, 1, 4, 6, 2, 5, 0, 3, 5, 0, 3];
+    let daysInMonth = [0, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31, 31, 28];
+    let daysOfWeek = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];    
+    let yearCode = ((year % 100) + Math.floor((year % 100) / 4)) % 7;
+    let centuries = [17,18,19,20,21,22,23];
+    let centuryCodes = [4,2,0,6,4,2,0];
+
+    var dayVal = yearCode + monthCode[months.indexOf(month)] + centuryCodes[centuries.indexOf(Math.floor(year / 100))] + day;
+    if (isLeapYear(year)) dayVal -= 1;
+    dayVal = dayVal % 7;
+   return daysOfWeek[dayVal];
+}  
+```  
+  
+This implementation follows the guide [here](https://artofmemory.com/blog/how-to-calculate-the-day-of-the-week/)
