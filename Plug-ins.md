@@ -333,3 +333,7 @@ This implementation follows the guide [here](https://artofmemory.com/blog/how-to
     * %YYYY for 4 digit year
     * %YY for 2 digit year
     * %TD for time of day
+* FR23: Allow user to specify any Screen Tints 
+    * Using RGBA values
+    * Using 6 Char Hex Codes
+    * Using 3 Char Hex Code
