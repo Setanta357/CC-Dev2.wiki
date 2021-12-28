@@ -12,12 +12,12 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [Auto-Updating Sprites](#auto-updating-sprites)  
 * [Galv Message Busts](#galvs-message-busts)  
 * [Bust Mod](#bust-mod)  
+* [VN Choices](#vn-choices)
 // Setanta Status Window  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
 //Text Image plugin  
-//Galv Message Bust  
-//Galv VN Choices  
+
   
   
 ## Making Plug-ins
@@ -221,4 +221,14 @@ Using the sprite sheet as the reference for the filepath allows further compatib
   
 To ensure the Mod works with your characters, ensure the parameter for 'Actors' is filled in with the names of the face images you use. Keep a standard, i.e. make sure if you name a Face file with an uppercase, all your other files follow that format, AND that the name you enter into the parameter is also uppercase. The 'Actors' parameter is array based, so ensure you fill in the zero index with a throw away name. Order your Actors appropriately by actor_id.  
   
-The way this mod checks to see if an actor is in the progression system or not is by checking against the Actor array to get the actor_id, and then seeing if the 'Actor' object it gets back from the progression system using that actor_id is null or not. If the character is not in the progression system, then this mod defaults back to the original execution.
+The way this mod checks to see if an actor is in the progression system or not is by checking against the Actor array to get the actor_id, and then seeing if the 'Actor' object it gets back from the progression system using that actor_id is null or not. If the character is not in the progression system, then this mod defaults back to the original execution.  
+  
+### VN Choices  
+  
+The the VN Choices comprise of 3 plug-ins: Galvs_VNChoices, HIME_DisabledChoices, and HIME_HiddenChoices.  
+  
+Galv's VN choices plug-in works off of the Game_Message and Game_Choices objects, and uses the VNChoices.png file that gets put into img/system folder. The plugin is applied automatically. To apply the appropriate background to the choices, the plug-in parses the choice text for **\b[x]**, and uses the value in x to determine from the 'top' which background in VNChoices.png to use.  
+  
+HIME's plug-ins work independently of Galv's plug-in, and affect the Game Choices data directly. For this plug-in to work, either script calls, or plug-in calls must be made directly BEFORE a choice list in the Event code. Each plug-in parses a condition using the eval function. The eval function takes a string and, if that string is 'code', then it will evaluate it and return a value. In this case, these conditions need to return a boolean value.  
+  
+For disabling a choice, the corresponding choice has a value ._disabled which gets set to true. This will cause the choice to be displayed, but greyed out and un-selectable. For hiding a choice, this plug-in splices it from the choices array, which will result in it not getting displayed at all.
