@@ -238,7 +238,7 @@ For disabling a choice, the corresponding choice has a value ._disabled which ge
   
 The day time system is still in development. However, it is a system that will keep track of the day and time, as well as applying any screen filters specified.  
   
-This plug-in will use a calendar system that tracks the Month, Day, and Year, as well as the Hour and Minute. It will use an array for the Month Names:  
+This plug-in will use a Gregorian calendar system that tracks the Month, Day, and Year, as well as the Hour and Minute. It will use an array for the Month Names:  
 ```["", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December", "January", "February"]```  
 and a corresponding array that tracks the days of each month:  
 ```[0, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31, 31, 28]```   
@@ -291,4 +291,26 @@ let getDayOfWeek = function(day, month, year) {
 }  
 ```  
   
-This implementation follows the guide [here](https://artofmemory.com/blog/how-to-calculate-the-day-of-the-week/)
+This implementation follows the guide [here](https://artofmemory.com/blog/how-to-calculate-the-day-of-the-week/)  
+   
+**List of Functional Requirements**  
+* FR1: Track the Date  
+* FR2: Track time of day  
+* FR3: Set start date  
+* FR4: Set start time  
+* FR5: Advance Day
+* FR6: Advance Time
+* FR7: Advance day if time goes from last to first
+* FR8: Advance Month
+* FR9: Advance Month if day goes over limit
+* FR10: Advance Year
+* FR11: Advance Year if Month goes over limit
+* FR12: Allow Gab Output of Date Time
+* FR13: Allow Date Output Formatting
+* FR14: Allow a user to set variables for day,month,year,timeOfDay (in that order)
+* FR15: Allow a user to set Switches for each day of week starting with Sunday, e.g. 144,145,146,147,148,149,150
+* FR16: Allow Output choices for Full Day/Month or for Short Day/Month ("Monday" vs "Mon", "February" vs "Feb")
+* FR17: Allow user to Set and Get any Day, Month, Year, timeOfDay
+* FR18: Allow user to define times of day via Parameter
+* FR19: Allow user to define month in terms of String and Int
+* FR20: Allow user to set Common events for each timeOfDay
