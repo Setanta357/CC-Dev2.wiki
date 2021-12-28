@@ -12,7 +12,8 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [Auto-Updating Sprites](#auto-updating-sprites)  
 * [Galv Message Busts](#galvs-message-busts)  
 * [Bust Mod](#bust-mod)  
-* [VN Choices](#vn-choices)
+* [VN Choices](#vn-choices)  
+* [Day/Time](#daytime-system)  
 // Setanta Status Window  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
@@ -231,4 +232,31 @@ Galv's VN choices plug-in works off of the Game_Message and Game_Choices objects
   
 HIME's plug-ins work independently of Galv's plug-in, and affect the Game Choices data directly. For this plug-in to work, either script calls, or plug-in calls must be made directly BEFORE a choice list in the Event code. Each plug-in parses a condition using the eval function. The eval function takes a string and, if that string is 'code', then it will evaluate it and return a value. In this case, these conditions need to return a boolean value.  
   
-For disabling a choice, the corresponding choice has a value ._disabled which gets set to true. This will cause the choice to be displayed, but greyed out and un-selectable. For hiding a choice, this plug-in splices it from the choices array, which will result in it not getting displayed at all.
+For disabling a choice, the corresponding choice has a value ._disabled which gets set to true. This will cause the choice to be displayed, but greyed out and un-selectable. For hiding a choice, this plug-in splices it from the choices array, which will result in it not getting displayed at all.  
+  
+### Day/Time System  
+  
+The day time system is still in development. However, it is a system that will keep track of the day and time, as well as applying any screen filters specified.  
+  
+This plug-in will use a calendar system that tracks the Month, Day, and Year, as well as the Hour and Minute. It will use an array for the Month Names: ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"] 
+and a corresponding array that tracks the days of each month: [0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]. And finally, an array to track the day names: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"].  
+**NOTE:** The ordering of the day names array is purposefully chosen to work with the week day algorithm below.  
+  
+The user will define the start year. The plug-in will then use the Leap Year formula to determine whether the year is a leap year. If it is, the plug-in will change February's days to 29.   
+A leap year is defined as the following:  
+1. If the year is evenly divisible by 4, go to step 2. Otherwise, go to step 5.
+2. If the year is evenly divisible by 100, go to step 3. Otherwise, go to step 4.
+3. If the year is evenly divisible by 400, go to step 4. Otherwise, go to step 5.
+4. The year is a leap year (it has 366 days).
+5. The year is not a leap year (it has 365 days).
+  
+To calculate day of the week, the following formula will be used:  
+W = (k + Math.floor(2.6m - 0.2) - 2C + Y + Math.floor(Y/4) + Math.floor(C/4)) % 7 
+
+
+where denotes the integer floor function,
+k is day (1 to 31)
+m is month (1 = March, ..., 10 = December, 11 = Jan, 12 = Feb) Treat Jan & Feb as months of the preceding year
+C is century (1987 has C = 19)
+Y is year (1987 has Y = 87 except Y = 86 for Jan & Feb)
+W is week day (0 = Sunday, ..., 6 = Saturday)
