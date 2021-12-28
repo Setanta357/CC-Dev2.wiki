@@ -225,6 +225,8 @@ If is recommended to use a hypen to split the actor name from the secondary labe
   
 The VN choices mechanic allows you to display multiple choices in the same manner a VN would allow. That is, a list in the center of the screen, in opposition to a list on either side of the screen. Galv's VN choices combined with HIMEs disabled/hidden choice plug-ins allows you to display choices in the center of the screen, and either hide and disable choices that the player hasn't unlocked yet.  
   
+**Choice Colors**  
 By turning the Galv's VN Choice plug-in mod on, it is automatically applied to any choice windows in the game. When defining choices, you can specify what background the choice has by using \b[x] before the choice label. The plug-in uses the 'x' value to determine which background the choice should have. Reference the VNChoices.png in the img/system folder for colors.  
   
+**Modifying Choices**  
 HIME's plug-ins allow the choices to be modified when they are displayed, but either plugin command, or script call. In general, some condition will have to be met, or not met, for choices to be affected. For example, suppose the player has three choices, but they won't be able to choose the 3rd choice if the character with actor_id 2 isnt level 3, then to disable it, you would pass the condition $gameSystem._progressionSystem.getActorLevel(2) != 3 to the function as the condition. I am currently unaware if this can be used with variables in the script call, so for now, use actual values on the RHS of the relation.
