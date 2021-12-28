@@ -307,6 +307,9 @@ This implementation follows the guide [here](https://artofmemory.com/blog/how-to
 * FR11: Advance Year if Month goes over limit
 * FR12: Allow Gab Output of Date Time
 * FR13: Allow Date Output Formatting
+    * Default formatting via Parameter
+    * Custom Formatting via Plug-in Function
+    * Reset default via Plug-in function
 * FR14: Allow a user to set variables for day,month,year,timeOfDay (in that order)
 * FR15: Allow a user to set Switches for each day of week starting with Sunday, e.g. 144,145,146,147,148,149,150
 * FR16: Allow Output choices for Full Day/Month or for Short Day/Month ("Monday" vs "Mon", "February" vs "Feb")
