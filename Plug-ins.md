@@ -313,4 +313,20 @@ This implementation follows the guide [here](https://artofmemory.com/blog/how-to
 * FR17: Allow user to Set and Get any Day, Month, Year, timeOfDay
 * FR18: Allow user to define times of day via Parameter
 * FR19: Allow user to define month in terms of String and Int
-* FR20: Allow user to set Common events for each timeOfDay
+* FR20: Allow user to set Common events for each of the following:   
+    * Advance Time of Day
+    * Advance Day    
+    * Advance Month  
+    * Advance Year   
+    * Change Time    
+    * Change Day    
+* FR21: Allow user to enable/disable Gab Message
+* FR22: Parse formatting characters 
+    * %FM for Full Month
+    * %SM for Short Month
+    * %DM for Digit Month
+    * %FD for Full Day
+    * %SD for Short Day
+    * %YYYY for 4 digit year
+    * %YY for 2 digit year
+    * %TD for time of day
