@@ -238,9 +238,13 @@ For disabling a choice, the corresponding choice has a value ._disabled which ge
   
 The day time system is still in development. However, it is a system that will keep track of the day and time, as well as applying any screen filters specified.  
   
-This plug-in will use a calendar system that tracks the Month, Day, and Year, as well as the Hour and Minute. It will use an array for the Month Names: ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"] 
-and a corresponding array that tracks the days of each month: [0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]. And finally, an array to track the day names: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"].  
-**NOTE:** The ordering of the day names array is purposefully chosen to work with the week day algorithm below.  
+This plug-in will use a calendar system that tracks the Month, Day, and Year, as well as the Hour and Minute. It will use an array for the Month Names:  
+```["", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December", "January", "February"]```  
+and a corresponding array that tracks the days of each month: 
+```[0, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31, 31, 28]```   
+And finally, an array to track the day names:  
+```["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]```  
+**NOTE:** The ordering of the the above arrays are chosen to work with the formula below.
   
 The user will define the start year. The plug-in will then use the Leap Year formula to determine whether the year is a leap year. If it is, the plug-in will change February's days to 29.   
 A leap year is defined as the following:  
@@ -255,8 +259,8 @@ W = (k + Math.floor(2.6m - 0.2) - 2C + Y + Math.floor(Y/4) + Math.floor(C/4)) % 
 
 
 where denotes the integer floor function,
-k is day (1 to 31)
-m is month (1 = March, ..., 10 = December, 11 = Jan, 12 = Feb) Treat Jan & Feb as months of the preceding year
-C is century (1987 has C = 19)
-Y is year (1987 has Y = 87 except Y = 86 for Jan & Feb)
-W is week day (0 = Sunday, ..., 6 = Saturday)
+k is day (1 to 31)  
+m is month (1 = March, ..., 10 = December, 11 = Jan, 12 = Feb) Treat Jan & Feb as months of the preceding year  
+C is century (1987 has C = 19)  
+Y is year (1987 has Y = 87 except Y = 86 for Jan & Feb)  
+W is week day (0 = Sunday, ..., 6 = Saturday)  
