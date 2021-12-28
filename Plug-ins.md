@@ -240,10 +240,10 @@ The day time system is still in development. However, it is a system that will k
   
 This plug-in will use a calendar system that tracks the Month, Day, and Year, as well as the Hour and Minute. It will use an array for the Month Names:  
 ```["", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December", "January", "February"]```  
-and a corresponding array that tracks the days of each month: 
+and a corresponding array that tracks the days of each month:  
 ```[0, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31, 31, 28]```   
-And finally, an array to track the day names:  
-```["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]```  
+And finally, an array to track the day names:   
+```["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]```   
 **NOTE:** The ordering of the the above arrays are chosen to work with the formula below.
   
 The user will define the start year. The plug-in will then use the Leap Year formula to determine whether the year is a leap year. If it is, the plug-in will change February's days to 29.   
