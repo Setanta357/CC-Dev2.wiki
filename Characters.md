@@ -302,6 +302,15 @@ In the future, Gaby is your typical 'hot girl that works'. She got by in school 
 * Once she's level 3, edge her for 3 days.  
 * Miss school for 1 day  
 * Go to school in the morning, this starts a cut scene, which starts **Event 4**  
+    * At this point, she is desperate for relief. At this point you take her somewhere quiet and whip it out.
+    * You say angrily as you have your way with her face, about how much money you wasted on her
+    * You go on to say about how you are going to take your pleasure from her, and that if she wants release, she will have to pay for it
+    * You say 'What's it going to be?', due to some deep seated sense of pride, she struggles to answer you 
+    * An internal monologue from her plays a little bit to get this point across
+    * Before she can answer, you say 'times up' and cast your spell on her, 
+    * this ultimately changes her sense of personal greed into a sense of service and she will do anything to please you
+* After this event, you start making passing income from her, and you can choose to 'pimp her out' or 'keep to yourself'
+    * There is no difference in the money you can make, only scenes you can view
 
 ## Jenny  
 ### Relationship  
