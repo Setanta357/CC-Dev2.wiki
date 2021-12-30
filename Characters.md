@@ -256,8 +256,12 @@ Final Classes (Dorothy Level 5): Dorothy imposes that they should always be expo
   
 ## Gaby  
 ### Relationship  
+  
+Relationship to MC: MC's work crush in the future. MC's schoolmate in the past.  
+  
 ### Description 
   
+In the future, Gaby is your typical 'hot girl that works'. She got by in school and early 20's off of her looks alone. However, as she aged she found it harder and harder to just be handed things, and had to figure out how to work for them. When she couldn't use her looks, she would resort to using her body for advancements. However, due to her own shortcomings in life, she ended up at the same job as the MC. At this job, shes lets the boss (Bryce) take advantage of her in return for job stability, raises, promotions etc. When the MC started giving her attention, she started to feel validation again, and kept using the MC to feel good about herself. She is aware of what she is doing, but doesn't care because she is only interested in herself. She also fears that if she did let the MC get anywhere with her, that he would see her for the shallow person she is, and would stop giving her attention and affirmations. In school, she didn't even know the MC existed because he was not 'hot' and not 'dangerous', or 'rich'. She doesn't have the attitude of a princess or a spoiled brat, but could care less if someone she couldn't get something from tried to talk to her. She thinks of herself as smart and kniving, but is only so lucky soley because of her looks.
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
 ---|---|---|---|---|---|---|---
