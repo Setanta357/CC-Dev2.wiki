@@ -261,18 +261,48 @@ Relationship to MC: MC's work crush in the future. MC's schoolmate in the past.
   
 ### Description 
   
-In the future, Gaby is your typical 'hot girl that works'. She got by in school and early 20's off of her looks alone. However, as she aged she found it harder and harder to just be handed things, and had to figure out how to work for them. When she couldn't use her looks, she would resort to using her body for advancements. However, due to her own shortcomings in life, she ended up at the same job as the MC. At this job, shes lets the boss (Bryce) take advantage of her in return for job stability, raises, promotions etc. When the MC started giving her attention, she started to feel validation again, and kept using the MC to feel good about herself. She is aware of what she is doing, but doesn't care because she is only interested in herself. She also fears that if she did let the MC get anywhere with her, that he would see her for the shallow person she is, and would stop giving her attention and affirmations. In school, she didn't even know the MC existed because he was not 'hot' and not 'dangerous', or 'rich'. She doesn't have the attitude of a princess or a spoiled brat, but could care less if someone she couldn't get something from tried to talk to her. She thinks of herself as smart and kniving, but is only so lucky soley because of her looks.
+In the future, Gaby is your typical 'hot girl that works'. She got by in school and early 20's off of her looks alone. However, as she aged she found it harder and harder to just be handed things, and had to figure out how to work for them. When she couldn't use her looks, she would resort to using her body for advancements. However, due to her own shortcomings in life, she ended up at the same job as the MC. At this job, shes lets the boss (Bryce) take advantage of her in return for job stability, raises, promotions etc. When the MC started giving her attention, she started to feel validation again, and kept using the MC to feel good about herself. She is aware of what she is doing, but doesn't care because she is only interested in herself. She also fears that if she did let the MC get anywhere with her, that he would see her for the shallow person she is, and would stop giving her attention and affirmations. In school, she didn't even know the MC existed because he was not 'hot' and not 'dangerous', or 'rich'. She doesn't have the attitude of a princess or a spoiled brat, but could care less if someone she couldn't get something from tried to talk to her. She thinks of herself as smart and kniving, but is only so lucky soley because of her looks.  
+
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
 ---|---|---|---|---|---|---|---
-**Morning** | - | - | - | - | - | - | - 
-**Noon** | - | - | - | - | - | - | - 
+**Morning** | - | School Hall | School Hall | School Hall | School Hall | School Hall | - 
+**Noon** | - | Playground | Playground | Playground | Playground | Playground | - 
 **Afternoon** | - | - | - | - | - | - | - 
-**Evening** | - | - | - | - | - | - | - 
-**Night** | - | - | - | - | - | - | -  
+**Evening** | Home | Home | Home | Home | Home | Home | Home 
+**Night** | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep  
    
 ### Quest Lines  
+**Prologue Quest**  
+* Buy Gift from Store  
+* Exit Store  
   
+**Gaby's Greed**
+* Eavesdrop on her in hallway find out she needs money  
+* After a day has passed, 'drop' your wallet, she'll pick it up, and you follow her
+* Once in a secluded area, confront her, this kicks off **Event 1**
+    * Gaby's events start with you paying her, hence 'greed'
+* Corrupt her some more, the decide to 'cause her to come to you'  
+* Talk to Freya about expensive popular things girls want
+    * Go to store and buy the SamSuck 2B, and the Cumbrigs Designer Sack (300 for the 2B and 200 for the Sack)
+    * Give Items to Freya
+* Go back to school, this causes a cut scene with Freya and Gaby, and ends with Gaby thinking "I need to sucker that nerd for all he's worth"
+* Once you have $100, talk to Gaby (She comes to you, but because its RPG you go to her)
+    * If you have the $100 this starts **Event 2**, 
+    * after event 2 her prices are cheaper as you start to convince her that shes not in it for the money
+* During Recess, go to her locker and take her purse and phone.  
+* Make sure you have $1000 and talk to her in the morning
+    * This kicks off **Event 3**
+    * She takes you some place private and seems a little desperate. You flash her your cash, and then make a deal for Snu-Snu
+    * Shes a little resistant at first but gives in eventually, you keep going until she is on the verge
+    * Once shes on the verge, you stop. At this point, you show her that you have her purse and phone, and the cash.
+    * You place the cash to one side of you and the purse/phone on the other side. 'The choice is yours' and you cast your spell
+    * Due to her high emotions, near orgasm, and out of control desires, the spell is highly effective and turns her greed for cash, into a greed for you  
+* After Event 3, she is now insatiable, but will do everything for free.
+* Once she's level 3, edge her for 3 days.  
+* Miss school for 1 day  
+* Go to school in the morning, this starts a cut scene, which starts **Event 4**  
+
 ## Jenny  
 ### Relationship  
 ### Description 
