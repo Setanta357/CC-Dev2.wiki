@@ -17,4 +17,73 @@ This sections covers all of the locations, maps, and production standards.
 A parallax is a 'background' for the map. Most maps will be designed using a base created by the RPGMaker software, this will include the floors and walls. All other details will be added using some photo editing software. Tiles for this game are 48x48, so take care when editing them.  
   
 **Parallax Locking**  
-A key feature will be what's called parallax locking. That is, all the events will move in tandem with the parallax. To achieve this, ensure that first there is no looping enabled. Secondly, the parallax file name MUST be preceeded with a '!'. 
+A key feature will be what's called parallax locking. That is, all the events will move in tandem with the parallax. To achieve this, ensure that first there is no looping enabled. Secondly, the parallax file name MUST be preceeded with a '!'.  
+  
+**Making Parallaxes**  
+The VX Ace tilesets were resized, but they often have some odd markings between tiles when used in the editor. To get a good crisp look, create the base map in the VX Ace editor, then resize it to 1.5 times its original size.  
+   
+After the base has been made, open it in a photo editor, and load up the resized tilesets that you will use to decorate it. Ensure the 'Grid' is showing and set to 48x48. USE LAYERS when editing.  
+
+
+### Locations
+
+These are the current maps available:  
+* Home
+    * 1st Floor
+    * 2nd Floor
+    * Backyard
+* Primary School
+    * Left Wing
+    * Right Wing
+    * Principals Office
+    * Nurse's Office
+    * Male/Female Restroom
+    * Playground
+* High School
+    * 1st Floor
+    * 2nd Floor
+* Library
+    * Main Room
+    * Morrigans Meeting Place
+* Techies
+    * Main
+    * Restroom
+* Park
+    * North Side
+    * East Side
+    * West Side
+    * South Side
+    * North-East Connect
+* Town
+    * Apartment Exterior
+        * Apartment Lobby
+        * MC Apartment
+    * Store Exterior
+        * Grocery Store
+* Downtown
+    * East Street
+    * West Street
+    * City Hall
+        * Main
+        * Mayors Office
+* Police Station
+    * Lobby
+    * Cells
+* Neighbors House
+    * 1st Floor
+    * 2nd Floor
+* Town Map  
+  
+Other Planned Locations:  
+* Mayors Mansion
+* Factory
+* Uptown Neighborhood
+* Inner-city Neighborhood
+* Hospital
+* Zoo  
+  
+Potential Expansions:  
+* Airport
+* Train Station
+* 2nd Town
+* Country Side
