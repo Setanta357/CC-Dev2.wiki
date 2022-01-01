@@ -9,7 +9,8 @@ A mechanic is any included system in the game. This includes things like the Que
 * [Quest Log](#quest-log)
 * [Progression System](#progression-system)
 * [Character Busts](#character-busts)  
-* [VN Choices](#vn-choices)
+* [VN Choices](#vn-choices)  
+* [Preferences](#preferences)  
 
 <hr>  
   
@@ -229,4 +230,11 @@ The VN choices mechanic allows you to display multiple choices in the same manne
 By turning the Galv's VN Choice plug-in mod on, it is automatically applied to any choice windows in the game. When defining choices, you can specify what background the choice has by using \b[x] before the choice label. The plug-in uses the 'x' value to determine which background the choice should have. Reference the VNChoices.png in the img/system folder for colors.  
   
 **Modifying Choices**  
-HIME's plug-ins allow the choices to be modified when they are displayed, but either plugin command, or script call. In general, some condition will have to be met, or not met, for choices to be affected. For example, suppose the player has three choices, but they won't be able to choose the 3rd choice if the character with actor_id 2 isnt level 3, then to disable it, you would pass the condition $gameSystem._progressionSystem.getActorLevel(2) != 3 to the function as the condition. I am currently unaware if this can be used with variables in the script call, so for now, use actual values on the RHS of the relation.
+HIME's plug-ins allow the choices to be modified when they are displayed, but either plugin command, or script call. In general, some condition will have to be met, or not met, for choices to be affected. For example, suppose the player has three choices, but they won't be able to choose the 3rd choice if the character with actor_id 2 isnt level 3, then to disable it, you would pass the condition $gameSystem._progressionSystem.getActorLevel(2) != 3 to the function as the condition. I am currently unaware if this can be used with variables in the script call, so for now, use actual values on the RHS of the relation.  
+  
+  
+### Preferences  
+  
+An in-game menu was provided to give the player a choice of preferences they would like to see, or not see. In game this is done through a Main Menu button for 'Preferences'. This menu is similar to the 'Options' menu, and is in fact based off of it. However, instead of volume and text speed etc, this menu specifically provides 'ON/OFF' or boolean values that map to switches. The Preference Label, value, and switch number are all determined by the plug-in parameters.  
+  
+When the Preference menu is loaded, the player will be able to select an option and press enter, or either arrow button to enable or disable that preference.
