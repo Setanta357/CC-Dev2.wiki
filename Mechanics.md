@@ -243,7 +243,7 @@ When the Preference menu is loaded, the player will be able to select an option 
   
 ### Day and Time  
   
-Since many characters locations will change based on the Day and/or Time of Day, there is an instituted Day/Time system. This system allows the user to track what day of week it is, as well as the Month, Year, and Period of Day. The plug-in allows connected Switches, Variables, and Screen Tints.  
+Since many characters locations will change based on the Day and/or Time of Day, there is an instituted Day/Time system. This system allows the user to track what day of week it is, as well as the Month, Year, and Period of Day. The plug-in allows connected Switches, Variables, and Screen Tints, and Common Event Numbers.  
   
 **Switches**  
 These switches dictate what time of day is active. For this project there are 5 times of day:  
@@ -255,4 +255,8 @@ These switches dictate what time of day is active. For this project there are 5 
 All the switches specified correspond to these.  
   
 **Variables**  
-The variables supplied allow the user to specify the Time of Day, Day, Month, and Year values.
+The variables supplied allow the user to specify the Time of Day, Day, Month, and Year values. There are Two additional Variables that can be specified as well, and those are for the Day Name, e.g. Monday Tuesday etc, and the Month Name e.g. January February etc.  
+  
+**Screen Tints**  
+This plug-in allows the user to specify any screen tints that should happen per time of day. These are usually formatted as:   
+delayTime_redValue_blueValue_greenValue_greyValue. You must provide as many of these as you provide times of day. In this case, five are provided with the game
