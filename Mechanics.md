@@ -243,7 +243,7 @@ When the Preference menu is loaded, the player will be able to select an option 
   
 ### Day and Time  
   
-Since many characters locations will change based on the Day and/or Time of Day, there is an instituted Day/Time system. This system allows the user to track what day of week it is, as well as the Month, Year, and Period of Day. The plug-in allows connected Switches, Variables, and Screen Tints, and Common Event Numbers.  
+Since many characters locations will change based on the Day and/or Time of Day, there is an instituted Day/Time system. This system allows the user to track what day of week it is, as well as the Month, Year, and Period of Day. The plug-in allows connected Switches, Variables, and Screen Tints, and Common Event Numbers. This plug-in will also work with the Gab Messages plug-in, and a Message format is provided in the parameters to define the message output.
   
 **Switches**  
 These switches dictate what time of day is active. For this project there are 5 times of day:  
@@ -259,4 +259,21 @@ The variables supplied allow the user to specify the Time of Day, Day, Month, an
   
 **Screen Tints**  
 This plug-in allows the user to specify any screen tints that should happen per time of day. These are usually formatted as:   
-delayTime_redValue_blueValue_greenValue_greyValue. You must provide as many of these as you provide times of day. In this case, five are provided with the game
+delayTime_redValue_blueValue_greenValue_greyValue. You must provide as many of these as you provide times of day. In this case, five are provided with the game  
+  
+**Common Events**  
+Since this game will set 'location switches' for the characters at certain times, it was decided to allow this plug-in to execute some Common events based on what is happening. The Common Events you can specify for are 'Advance Period', 'Advance Day', 'Advance Month', and 'Advance Year'.  
+If you have Events that occur when a certain period is reached, you can add them to the Common Event for Advance Period under a Conditional.  
+  
+  
+**Accessing Data outside Variables/Switches**  
+If you want to access a data member of this system without using game variables or switches, then use the following:  
+```js
+$gameSystem._dayTime._tod
+$gameSystem._dayTime._day
+$gameSystem._dayTime.getDayName();
+$gameSystem._dayTime._month
+$gameSystem._dayTime._year
+$gameSystem._dayTime._stringYear
+```
+
