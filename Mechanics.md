@@ -11,6 +11,7 @@ A mechanic is any included system in the game. This includes things like the Que
 * [Character Busts](#character-busts)  
 * [VN Choices](#vn-choices)  
 * [Preferences](#preferences)  
+* [Day and Time](#day-and-time)
 
 <hr>  
   
@@ -237,4 +238,21 @@ HIME's plug-ins allow the choices to be modified when they are displayed, but ei
   
 An in-game menu was provided to give the player a choice of preferences they would like to see, or not see. In game this is done through a Main Menu button for 'Preferences'. This menu is similar to the 'Options' menu, and is in fact based off of it. However, instead of volume and text speed etc, this menu specifically provides 'ON/OFF' or boolean values that map to switches. The Preference Label, value, and switch number are all determined by the plug-in parameters.  
   
-When the Preference menu is loaded, the player will be able to select an option and press enter, or either arrow button to enable or disable that preference.
+When the Preference menu is loaded, the player will be able to select an option and press enter, or either arrow button to enable or disable that preference.  
+
+  
+### Day and Time  
+  
+Since many characters locations will change based on the Day and/or Time of Day, there is an instituted Day/Time system. This system allows the user to track what day of week it is, as well as the Month, Year, and Period of Day. The plug-in allows connected Switches, Variables, and Screen Tints.  
+  
+**Switches**  
+These switches dictate what time of day is active. For this project there are 5 times of day:  
+* Morning
+* Noon
+* Afternoon
+* Evening
+* Night  
+All the switches specified correspond to these.  
+  
+**Variables**  
+The variables supplied allow the user to specify the Time of Day, Day, Month, and Year values.
