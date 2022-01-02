@@ -20,7 +20,6 @@ Description | Filename | Credit | Location
 
 ### Plug-ins
 **In Progress:**
- Galv's Message busts, Credit to Galv from Galv's Scripts
 
 **Final:**  
 
@@ -55,3 +54,4 @@ Description | Filename | Credit | Location
 Description | Filename | Credit | Location
 ---|---|---|---
 Window Border | Window.png / Grey.png | Yanfly | img/system
+Doors | mlogDoors.png | mlog | img/characters
