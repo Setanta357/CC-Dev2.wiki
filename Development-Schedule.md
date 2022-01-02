@@ -26,5 +26,5 @@ Week | Planned | Developed
 ---|---|----
 12/12-12/18 | Gab Messages Plug-in, Quest Log Plug in | Gab Messages (Then erased), Half of Quest Log
 12/19-12/25 | Gab Messages, Quest Log, and Progression System Plug-ins | Gab Messages 1.0.2, Quest Log 1.0.2, Progression System, Auto-updating Sprites
-12/26-1/1 | Message Busts, Message Bust Mod, VN Choices | Message Busts, Message Bust Mod, VN Choices, Disabled and Hidden Choices, Day/Time System, Preferences, Original Maps Resized, Map Doors and Transfers in Progress
+12/26-1/1 | Message Busts, Message Bust Mod, VN Choices | Message Busts, Message Bust Mod, VN Choices, Disabled and Hidden Choices, Day/Time System, Preferences, Original Maps Resized, Map Doors and Transfers
 1/2 - 1/8 | Basic Character Sprites, Default and Level 0/1 Busts, Prologue | TBD
