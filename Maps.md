@@ -7,11 +7,15 @@ This sections covers all of the locations, maps, and production standards.
 
 ## Tables of Contents  
 
+* [Maps](#maps)
 * [Parallax](#parallax)
 * [Locations](#locations)
 
 <hr>
 
+### Maps  
+  
+All maps in this game must be a minimum of 21 x 17 tiles, the UI and Screen sizes are 1008 x 816 respectively. Keeping to these standards will prevent any un-wanted looping on the map.
 ### Parallax
 
 A parallax is a 'background' for the map. Most maps will be designed using a base created by the RPGMaker software, this will include the floors and walls. All other details will be added using some photo editing software. Tiles for this game are 48x48, so take care when editing them.  
