@@ -352,7 +352,7 @@ Jessica had a very normal childhood, and every chance to make friends and be hap
 She is the founder, CEO, and Owner of tECHIE'S. Also she is Bryce's mother.  
 
 ### Description  
-Lisa is the definition of uptight girlboss. She feels that just because she's a woman she has to be a complete cunt to get by in a mans world. She out as if she has something to prove. She's cold, calculating, and brutal when she has to be. She does however, make it a point to make a good first impression, and never intends to make immediate enemies with someone. She is very clever, and uses every tool at her disposal to get information on those around her. She is also a strict and stern parent, who wishes her son to grow up and take over the business. She's not abusive to Bryce, but she isn't warm either and tends to keep him at arms length. Being the owner of a business, Lisa does have a substantial amount of money and makes a very comfortable living, but she tends not to over-indulge.  
+Lisa Slate is the definition of uptight girlboss. She feels that just because she's a woman she has to be a complete cunt to get by in a mans world. She out as if she has something to prove. She's cold, calculating, and brutal when she has to be. She does however, make it a point to make a good first impression, and never intends to make immediate enemies with someone. She is very clever, and uses every tool at her disposal to get information on those around her. She is also a strict and stern parent, who wishes her son to grow up and take over the business. She's not abusive to Bryce, but she isn't warm either and tends to keep him at arms length. Being the owner of a business, Lisa does have a substantial amount of money and makes a very comfortable living, but she tends not to over-indulge.  
   
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
@@ -496,7 +496,7 @@ Rose is friendly with the MC, she sees him often because of the amount of time B
 Relationship to MC: Teacher  
   
 ### Description  
-Teresa is a very dedicated woman who loves educating young minds. She wants the best for her students, and will do everything she can for them. This devotion to her students has left her love life hanging. At 46 years old, she is divorced and living on alimony and her teacher pay. She can feel really lonely at times, and is one bad day away from going full cat lady.  
+Teresa Smith is a very dedicated woman who loves educating young minds. She wants the best for her students, and will do everything she can for them. This devotion to her students has left her love life hanging. At 46 years old, she is divorced and living on alimony and her teacher pay. She can feel really lonely at times, and is one bad day away from going full cat lady.  
   
 Teresa has a habit of acting like a mother towards her young students, in that she might snap at them one minute, and be really sweet the next. She isn't afraid to be stern, but with a little bit acting she can easily be swayed to help a student in need.  
   
