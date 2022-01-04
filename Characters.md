@@ -31,7 +31,19 @@ The first non-vanilla level, TBD.
 **Level 5**  
 The final level, but maybe not final outfit  
   
+### Busts  
+  
+The currently implemented bust mod accesses images based on the 'face' image name, as well as information gained from the progression system, that is their level, and their state. All character in the progression system will be given 'level' outfits. That is to say, they each have a unique outfit for their level. Each outfit also has a state attached to it, in this case that can be default, wet, or white. Due to unknown future plans, each 'face' image name is extended with _base for now. In the future, this may change and allow variations to the characters base form, so for now when saving character busts, ensure their filepaths are like so:  
+```   
+img/pictures/face_fileName/level0/stateName/indexNumber.png
+```  
+  
+Not all characters will be in the progression system, and even some of those that are, will have dialogues present when they haven't been added. To work with this, each character will also have to have a default set of images saved as:  
+``` 
+img/pictures/actorName_indexNumber.png  
+```  
 
+I would like to implement left and right aligned busts to make conversations appear more natural, therefore image dimensions will be set to ensure similar sizes to those of the included bust images. Approx 500px x 300px.
   
 
 ## Table of Contents
