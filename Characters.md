@@ -361,7 +361,26 @@ Jenny is a bit ambiguous, shy, and a bit reserved. A classic 'introvert'. When s
     * Based on your choice from Event 1, this will either be 'she does something for you' or 'you do something for her'  
     * The tutoring begins and eventually 'fades to black', then fades back in, for this question, regardless of the path, you cast the spell on her
     * This starts **Event 2**
-
+* You now have the option to start tutoring from home (this will be used for other things, its not pertinent to her story)  
+* When she is leveled up far enough, talk to her at school  
+* She will say that she is doing better on tests, and that she is thankful for your help, but doesn't think its needed anymore.  
+* Talk to her teacher, and cast a spell on her.  
+    * Suggest that she give Jenny an especially hard test, but give everyone else a really easy test.  
+* Wait until friday afternoon, and talk to her at school  
+    * She is tearing up since she failed so hopelessly on the test, while seeing that everyone else aced the test  
+    * 'That's a shame, good luck' and start to walk away  
+    * Depending on your earlier choice, she either demands you to tutor you, or pleads helplessly
+    * She says, "You are not done here. You will tutor me again, and if you do a good job, I will reward you for your troubles"  
+    * **OR**
+    * She says 'wait! please tutor me again', to which you answer "Why should I? The second you got just a little bit better you turned around and dropped me?"  
+        * She pleads so desperately and you tell her this is her last chance
+    * You cast the spell on her, and set a date for tonight at her place    
+* Go to Jenny's house during the Evening  
+    * You run into Jenny's mom  
+        * So you're the young man thats been tutoring my daughter, I must say, I didn't believe her when she said you we so young   
+        * Respectfully acknowledge her compliment, and flirt with her
+        * She acts disgusted by your remark, but then shows she is impressed by your boldness  
+        * As you say your goodbyes you grab her behind, and as she goes to smack you, you cast the spell on her
   
 ## Jessica  
 ### Relationship  
