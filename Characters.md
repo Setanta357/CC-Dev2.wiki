@@ -273,7 +273,7 @@ Relationship to MC: MC's work crush in the future. MC's schoolmate in the past.
   
 ### Description 
   
-In the future, Gaby is your typical 'hot girl that works'. She got by in school and early 20's off of her looks alone. However, as she aged she found it harder and harder to just be handed things, and had to figure out how to work for them. When she couldn't use her looks, she would resort to using her body for advancements. However, due to her own shortcomings in life, she ended up at the same job as the MC. At this job, shes lets the boss (Bryce) take advantage of her in return for job stability, raises, promotions etc. When the MC started giving her attention, she started to feel validation again, and kept using the MC to feel good about herself. She is aware of what she is doing, but doesn't care because she is only interested in herself. She also fears that if she did let the MC get anywhere with her, that he would see her for the shallow person she is, and would stop giving her attention and affirmations. In school, she didn't even know the MC existed because he was not 'hot' and not 'dangerous', or 'rich'. She doesn't have the attitude of a princess or a spoiled brat, but could care less if someone she couldn't get something from tried to talk to her. She thinks of herself as smart and kniving, but is only so lucky soley because of her looks.  
+In the future, Gaby is your typical 'hot girl that works'. She got by in school and early 20's off of her looks alone. However, as she aged she found it harder and harder to just be handed things, and had to figure out how to work for them. When she couldn't use her looks, she would resort to using her body for advancements. However, due to her own shortcomings in life, she ended up at the same job as the MC. At this job, shes lets the boss (Bryce) take advantage of her in return for job stability, raises, promotions etc. When the MC started giving her attention, she started to feel validation again, and kept using the MC to feel good about herself. She is aware of what she is doing, but doesn't care because she is only interested in herself. She also fears that if she did let the MC get anywhere with her, that he would see her for the shallow person she is, and would stop giving her attention and affirmations. In school, she didn't even know the MC existed because he was not 'hot' and not 'dangerous', or 'rich'. She doesn't have the attitude of a princess or a spoiled brat, but could care less if someone she couldn't get something from tried to talk to her. She thinks of herself as smart and conniving, but is only so lucky solely because of her looks.  
 
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
@@ -326,18 +326,42 @@ In the future, Gaby is your typical 'hot girl that works'. She got by in school 
 
 ## Jenny  
 ### Relationship  
-### Description 
+
+Relationship to MC: Acquaintance, known through Christine  
+
+### Description  
+Jenny is a bit ambiguous, shy, and a bit reserved. A classic 'introvert'. When she gets to know someone she opens up a lot. On the surface, she seems perfectly normal, and polite. Underneath, she is a class A 'freak'. She doesn't give too much about herself away, but not in a mysterious way. She wants to explore things with others, and has an interest in the same sex, but shows no outward interest. She is also not too good on picking up social ques, and is completely oblivious to Christine's interest in her. She is also fairly studious, and will usually make sure her school work is done before hanging out with friends.
   
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
 ---|---|---|---|---|---|---|---
-**Morning** | - | - | - | - | - | - | - 
-**Noon** | - | - | - | - | - | - | - 
-**Afternoon** | - | - | - | - | - | - | - 
-**Evening** | - | - | - | - | - | - | - 
-**Night** | - | - | - | - | - | - | -  
+**Morning** | - | High School | High School | High School | High School | High School | - 
+**Noon** | - | High School Field | High School Field | High School Field | High School Field | High School Field | - 
+**Afternoon** | - | Home Room | Home Room | Home Room | Home Room | Home Room | - 
+**Evening** | - | Home Shower | - | Home Shower | - | - | Home Shower 
+**Night** | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep | Home Sleep  
    
 ### Quest Lines  
+  
+**Jenny's Just Desserts**  
+* Talk to Jenny at her locker in the high school  
+    * She is freaking out because she lost her homework, talk to her and offer to find her homework  
+    * Locate her homework somewhere on the field outside  
+* Return Jenny's homework to her  
+    * Either demand a reward stay silent (I am planning a personality option with her)  
+    * After choosing, this causes **Event 1**  
+* Once she is leveled up enough, talk to her in the afternoon  
+    * She is stressing because she almost failed her exam  
+    * You offer to tutor her, but she laughs, because how could 'you' someone younger than her help tutor her  
+    * You snatch her failed test from her, and start answering the questions, then tell her to check textbook.  
+        * Morrigan actually helps you here if she is still inhabiting your body, otherwise you use a bit of intelligence boosting magic  
+    * She is shocked, and actually decides to accept your deal  
+* Make a tutoring date at her place  
+* While tutoring, you can institute a right/wrong reward system  
+    * Based on your choice from Event 1, this will either be 'she does something for you' or 'you do something for her'  
+    * The tutoring begins and eventually 'fades to black', then fades back in, for this question, regardless of the path, you cast the spell on her
+    * This starts **Event 2**
+
   
 ## Jessica  
 ### Relationship  
