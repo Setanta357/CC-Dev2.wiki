@@ -32,34 +32,34 @@ The images, and dialogues for a scene will be represented and saved in a json fi
 {
     level_1 : { 
                 images: [
-                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
+                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png'],
                           [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
                         ],
                dialogue: [
-                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula']
+                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula'],
                            ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
                          ],
     },
     level_2 : { 
                 images: [
-                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
+                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png'],
                           [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
                         ],
                dialogue: [
-                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula']
+                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula'],
                            ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
                          ],
     },
     level_3 : { 
                 images: [
-                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
+                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png'],
                           [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
                         ],
                dialogue: [
-                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula']
+                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula'],
                            ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
                          ],
-    }
+    },
     
 }
 ```  
