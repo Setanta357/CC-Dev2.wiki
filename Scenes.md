@@ -27,7 +27,7 @@ The currently proposed design for a scene, is a js based 'scene helper' that wil
 In general, a scene will contain sets of images that will be displayed in sequence, repeatedly, to emulate a type of animation. Then, over the top of those images, a dialogue window will appear denoting what each character is saying. The groups of images that will be repeated will be loaded in tandem with the lines of dialogue that go with them.  
   
 The images, and dialogues for a scene will be represented and saved in a json file. The file will have the format as below:  
-```json  
+```js  
 {
     images: [
         [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
