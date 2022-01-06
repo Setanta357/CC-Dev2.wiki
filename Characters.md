@@ -377,10 +377,17 @@ Jenny is a bit ambiguous, shy, and a bit reserved. A classic 'introvert'. When s
     * You cast the spell on her, and set a date for tonight at her place    
 * Go to Jenny's house during the Evening  
     * You run into Jenny's mom  
-        * So you're the young man thats been tutoring my daughter, I must say, I didn't believe her when she said you we so young   
+        * So you're the young man that's been tutoring my daughter, I must say, I didn't believe her when she said you we so young   
         * Respectfully acknowledge her compliment, and flirt with her
         * She acts disgusted by your remark, but then shows she is impressed by your boldness  
-        * As you say your goodbyes you grab her behind, and as she goes to smack you, you cast the spell on her
+        * As you say your goodbyes you grab her behind, and as she goes to smack you, you cast the spell on her  
+* Fade out to Scene in Jenny's room  
+* Depending on which path you take  
+    * 'Before we start, lets get you relaxed' (Dominate)  
+    * 'Before we start, rub my shoulders so I can relax' (Submissive)  
+    * As she is getting into it, 'Do you know why you failed your test?'  
+    * You can feel her getting riled up, and you cast the spell, this causes **Event 3**
+
   
 ## Jessica  
 ### Relationship  
