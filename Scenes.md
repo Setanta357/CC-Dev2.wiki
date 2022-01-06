@@ -28,6 +28,7 @@ In general, a scene will contain sets of images that will be displayed in sequen
   
 The images, and dialogues for a scene will be represented and saved in a json file. The file will have the format as below:  
 ```js  
+{
     images: [
         [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
         [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
@@ -36,7 +37,8 @@ The images, and dialogues for a scene will be represented and saved in a json fi
         ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula']
         ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
     ],
-}```  
+}
+```  
   
 If there is no image set to go with the corresponding dialog, by default it will pause the image on the last image of the last image set. 
 
