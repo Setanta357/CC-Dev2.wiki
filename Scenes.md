@@ -30,6 +30,7 @@ In general, a scene will contain sets of images that will be displayed in sequen
 The images, and dialogues for a scene will be represented and saved in a json file. The file will have the format as below:  
 ```js  
 {
+    actor_id: actor_id,
     level_1 : { 
                 images: [
                           [ 'img1.png', 'img2.png', 'img3.png', 'img4.png'],
