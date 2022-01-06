@@ -46,7 +46,18 @@ If there is no image set to go with the corresponding dialog, by default it will
 The Scene helper will extract the \n[d] elements from the dialogue and use them to create the name window for the dialogue window. Any dialogue after the initial \n[d] will be replaced by inbuilt text translator from the system. 
 
 ## Prologue
-
+  
+The prologue starts with the MC waking up to an alarm clock. His dog barks, and he gets out of bed. Then he shuffles his way to the shower. Fade out.  
+  
+Fade In, MC Walking in front of apt building, que Crows Caw. Fade Out.  
+  
+Fade in, he is coming into work. Bryce sprite has '!' emoji, and rushes over to MC. Bryce Berates MC, MC sprite has the '><' emoji, and then goes to desk. Fade Out.  
+  
+Fade in, Gaby exits the restroom and makes her way to the desk next to MC. Gaby and MC talk. Bryce sprite has '!' emoji, then Bryce yells to interrupt. Gaby has 'sweat' emoji, then apologizes and rushes to Bryce's office. MC sprite has 'sweat' emoji, then returns to work. Fade Out.  
+  
+Fade In. MC Walking in front of store, happily talking to himself. Cue Crow Caw. Fade Out.  
+  
+Fade In. MC Inside of Grocery Store. Finishes his monologue. Let the player control the character for a bit. Do not allow exit from store. MC goes to counter, open shop screen. Player has some money, but not enough for all the nice stuff in menu, just for some flowers
 ## Badb  
 ## Christine  
 ## Damien  
