@@ -30,21 +30,46 @@ In general, a scene will contain sets of images that will be displayed in sequen
 The images, and dialogues for a scene will be represented and saved in a json file. The file will have the format as below:  
 ```js  
 {
-    images: [
-        [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
-        [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
-    ],
-    dialogues: [
-        ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula']
-        ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
-    ],
+    level_1 : { 
+                images: [
+                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
+                          [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
+                        ],
+               dialogue: [
+                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula']
+                           ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
+                         ],
+    },
+    level_2 : { 
+                images: [
+                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
+                          [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
+                        ],
+               dialogue: [
+                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula']
+                           ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
+                         ],
+    },
+    level_3 : { 
+                images: [
+                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png']
+                          [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
+                        ],
+               dialogue: [
+                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula']
+                           ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
+                         ],
+    }
+    
 }
 ```  
   
-If there is no image set to go with the corresponding dialog, by default it will pause the image on the last image of the last image set. 
-
+Depending on the level of the character involved, the corresponding level entry will be chosen. Each set of images in images corresponds to a set of lines in dialogue. While the current dialogue set is active, the images will cycle. When the dialogue set increments to the next one, so will the images. By default, if there are more dialogue sets than image sets, once the dialogue set is further than the images, the image displayed will be the last one from the last set of images.  
+   
+The break down by level not only allows different dialogues, but also re-creation of scenes to use the right outfit. Later, some of the scenes may be re-done to also include the 'preg' option.  
+  
 The Scene helper will extract the \n[d] elements from the dialogue and use them to create the name window for the dialogue window. Any dialogue after the initial \n[d] will be replaced by inbuilt text translator from the system. 
-
+  
 ## Prologue
   
 The prologue starts with the MC waking up to an alarm clock. His dog barks, and he gets out of bed. Then he shuffles his way to the shower. Fade out.  
