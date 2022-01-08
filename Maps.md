@@ -85,6 +85,7 @@ Other Planned Locations:
 * Inner-city Neighborhood
 * Hospital
 * Zoo  
+* Day Care
   
 Potential Expansions:  
 * Airport
