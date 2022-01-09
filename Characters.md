@@ -457,19 +457,39 @@ Lisa Slate is the definition of uptight girlboss. She feels that just because sh
 
 ## Maria  
 ### Relationship  
+Relationship to MC: She is a shopkeeper at the grocery store  
+
 ### Description 
+There is not a whole lot to know about Maria, she works as a shopkeeper for a living. She doesn't really have too much ambition in life, and just wants to live easy. All of her friends have moved away, so now it's just her and her family living in town. She tries to stay just professional enough at work to not get fired, but will not usually put in any excess energy if it is not needed. She is very pretty, and well liked, and is up for a promotion for the store manager position, though she doesn't know it yet.  
   
 ### Locations     
 --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
 ---|---|---|---|---|---|---|---
-**Morning** | - | - | - | - | - | - | - 
-**Noon** | - | - | - | - | - | - | - 
-**Afternoon** | - | - | - | - | - | - | - 
+**Morning** | Store | Store | Store | Store | Store | Store | Store 
+**Noon** | Store | Store | Store | Store | Store | Store | Store 
+**Afternoon** | Store | Store | Store | Store | Store | Store | Store 
 **Evening** | - | - | - | - | - | - | - 
 **Night** | - | - | - | - | - | - | -  
    
 ### Quest Lines  
   
+**Maria's Modesty**  
+* Get Maria Alone in the back of the store  
+    * This causes **Event 1**  
+* Talk to her a few times get to know her  
+* After the 3rd conversation, on your next visit to the store a cutscene plays  
+    * This cutscene is Maria getting promoted to store manager (Since shes the only one that really even works there)  
+    * This cutscene will also introduce "District Manager" (which may or may not be tied into rosalines story line)  
+* Buy a Cake, and tell her its for celebrating her promotion  
+    * She meets you in the breakroom, this causes **Event 2**
+* Ask about adult items, and say that sinces shes manager, she can now decide to sell them  
+* Wait a few days, then revisit the shop  
+* Buy a vibrator  
+* Make her wear the vibrator starting in the morning  
+* Come back in the afternoon and talk to her  
+    * At this point she's already had multiple O's and can barely stand 
+    * You take her into the backroom with some fresh toys, this starts **Event 3**  
+
 ## Morrigan  
 ### Relationship  
 ### Description 
