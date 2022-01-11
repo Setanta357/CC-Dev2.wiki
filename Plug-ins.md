@@ -14,7 +14,7 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [Bust Mod](#bust-mod)  
 * [VN Choices](#vn-choices)  
 * [Day/Time](#daytime-system)  
-// Setanta Status Window  
+* [Status Window)(#status-window) 
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
 //Text Image plugin  
@@ -338,5 +338,8 @@ This implementation follows the guide [here](https://artofmemory.com/blog/how-to
     * Using 6 Char Hex Codes
     * Using 3 Char Hex Code
 
+### Status Window  
+  
+As of 1/10/2022, the status window is planned, but not implemented. The status window will be added to the main menu, and the plug-in itself will replace the default 'status window' that the main menu provides. The status window will have a title 'Characters', and inside the window, will be a horizontal list of select-able items. These items will contain the name of the character, and a bust image of the character. For characters not yet met, the name will be 'Unknown', and the image will be a grey-ed out portrait of them. Buttons may or may not be added to assist touch players with scrolling. When a portrait is double clicked, or 'enter' is pressed, the window will be replaced with a whole profile window of the character. This status window will work in conjunction with the Progression system, but will also have its own set of data saved under a 'Profile.json' file located in the data folder. The profile window will also allow the user to transport to the character, or have the character summoned to them. On summon, it adds the character to the party.  
 
-![Test](https://ibb.co/9ymDd8F)
+![Test](https://i.ibb.co/qmLS2yt/Untitled.png)
