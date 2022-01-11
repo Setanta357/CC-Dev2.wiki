@@ -14,7 +14,7 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [Bust Mod](#bust-mod)  
 * [VN Choices](#vn-choices)  
 * [Day/Time](#daytime-system)  
-* [Status Window)(#status-window) 
+* [Status Window](#status-window)  
 //Visustella Core MZ Plugin  
 //Visustella Messages Plugin  
 //Text Image plugin  
