@@ -337,3 +337,6 @@ This implementation follows the guide [here](https://artofmemory.com/blog/how-to
     * Using RGBA values
     * Using 6 Char Hex Codes
     * Using 3 Char Hex Code
+
+
+![Test](https://ibb.co/9ymDd8F)
