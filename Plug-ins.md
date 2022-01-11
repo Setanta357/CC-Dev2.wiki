@@ -340,6 +340,24 @@ This implementation follows the guide [here](https://artofmemory.com/blog/how-to
 
 ### Status Window  
   
-As of 1/10/2022, the status window is planned, but not implemented. The status window will be added to the main menu, and the plug-in itself will replace the default 'status window' that the main menu provides. The status window will have a title 'Characters', and inside the window, will be a horizontal list of select-able items. These items will contain the name of the character, and a bust image of the character. For characters not yet met, the name will be 'Unknown', and the image will be a grey-ed out portrait of them. Buttons may or may not be added to assist touch players with scrolling. When a portrait is double clicked, or 'enter' is pressed, the window will be replaced with a whole profile window of the character. This status window will work in conjunction with the Progression system, but will also have its own set of data saved under a 'Profile.json' file located in the data folder. The profile window will also allow the user to transport to the character, or have the character summoned to them. On summon, it adds the character to the party.  
+As of 1/10/2022, the status window is planned, but not implemented. The status window will be added to the main menu, and the plug-in itself will replace the default 'status window' that the main menu provides. The status window will have a title 'Characters', and inside the window, will be a horizontal list of select-able items. These items will contain the name of the character, and a bust image of the character. For characters not yet met, the name will be 'Unknown', and the image will be a grey-ed out portrait of them. Buttons may or may not be added to assist touch players with scrolling. When a portrait is double clicked, or 'enter' is pressed, the window will be replaced with a whole profile window of the character. This status window will work in conjunction with the Progression system, but will also have its own set of data saved under a 'Profile.json' file located in the data folder. The profile window will also allow the user to transport to the character, or have the character summoned to them. On summon, it adds the character to the party. For fast travel to work, a common event for transporting to where that character is must be defined. This will mean some very tedious work generally. If the location is '-' or 'unknown' then fast travel will be disabled.
 
-![Test](https://i.ibb.co/qmLS2yt/Untitled.png)
+![Test](https://i.ibb.co/qmLS2yt/Untitled.png)  
+  
+The format of the 'Profile.json' file will be as follows:  
+```js
+    [
+        {
+            "actor_id": actor_id,
+            "description": "enter a description here, any \n[d] will be translated, and \n will be processed after",
+            "locations": [["sunday_morning","monday_morning", "tuesday_morning", "thrusday_morning", "friday_morning", "saturday_morning"],
+                          ["sunday_noon",   "monday_noon",    "tuesday_noon",    "thrusday_noon",    "friday_noon",    "saturday_noon"],
+                      ["sunday_afternoon","monday_afternoon","tuesday_afternoon","thrusday_afternoon","friday_afternoon","saturday_afternoon"],
+                          ["sunday_evening","monday_evening", "tuesday_evening", "thrusday_evening", "friday_evening",  "saturday_evening"],
+                          ["sunday_night","monday_night", "tuesday_night", "thrusday_night", "friday_night",  "saturday_night"]],
+            "fast_travel_event_id": event_id
+        }
+    ]
+``` 
+  
+All subsequent display information, such as 'status', 'current exp', and 'exp to next level' are gained from the progression system. The displayed image is ALSO gained from the progression system. However, instead of a bust image, this might be changed to a 75 - 85% full character image, which will most likely be stored in its own folder 'profile', but that has yet to be determined
