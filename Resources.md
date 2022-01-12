@@ -33,6 +33,9 @@ Character Bust Mod | SetantaMessageBustMod.js | Me/Galv | js/plugins
 VN Choices | GALV_VisualNovelChoicesMZ.js | Galv | js/plugins
 Disabled Choice Conditions | HIME_DisabledChoiceConditions.js | HIME | js/plugins
 Hidden Choice Conditions | HIME_HiddenChoiceConditions.js | HIME | js/plugins
+Status Window | SetantaStatusWindow.js | None/Me | js/plugins
+Preferences | SetantaPreferences.js | None/Me | js/plugins
+Progression Sprites| SetantaProgressionSprites.js | None/Me | js/plugins
 
 <hr>
 
@@ -42,7 +45,7 @@ Hidden Choice Conditions | HIME_HiddenChoiceConditions.js | HIME | js/plugins
 **Final:**  
 
 Description | Filename | Credit | Location
----|---|---|---
+Birds|PandaMaru_MV_Birds_recolor_by_McSundae|PandaMaru & McSundae|img/characters
 
 
 ### Others  
