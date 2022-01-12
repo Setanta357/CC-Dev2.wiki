@@ -15,7 +15,7 @@ Short Description of Resource | Saved Filename | Author/Credit Receiver | Locati
 **Final:**  
 
 Description | Filename | Credit | Location
----|---|---|---
+Celianna Modern Tileset|celiannatile a1-5 b-d|Celianna| img/tilesets
 <hr>
 
 ### Plug-ins
