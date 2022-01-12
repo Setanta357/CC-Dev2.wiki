@@ -46,6 +46,7 @@ Progression Sprites| SetantaProgressionSprites.js | None/Me | js/plugins
 **Final:**  
 
 Description | Filename | Credit | Location
+---|---|---|---
 Birds|PandaMaru_MV_Birds_recolor_by_McSundae|PandaMaru & McSundae|img/characters
 
 
