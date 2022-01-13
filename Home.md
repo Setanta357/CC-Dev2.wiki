@@ -31,5 +31,5 @@ This game will include everything that I have wanted in a game that other develo
 * [Mechanics](https://github.com/Setanta357/CC-Dev2/wiki/Mechanics)
 * [Maps](https://github.com/Setanta357/CC-Dev2/wiki/Maps)
 * [Characters](https://github.com/Setanta357/CC-Dev2/wiki/Characters)
-* Story
+* [Story](https://github.com/Setanta357/CC-Dev2/wiki/Story)
 * [Plug-ins](https://github.com/Setanta357/CC-Dev2/wiki/Plug-ins)
