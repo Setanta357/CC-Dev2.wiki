@@ -12,6 +12,7 @@ A mechanic is any included system in the game. This includes things like the Que
 * [VN Choices](#vn-choices)  
 * [Preferences](#preferences)  
 * [Day and Time](#day-and-time)
+* [Powers](#powers)
 
 <hr>  
   
@@ -277,3 +278,8 @@ $gameSystem._dayTime._year
 $gameSystem._dayTime._stringYear
 ```
 
+### Powers  
+  
+The powers mechanic will work by use of system switches, variables, and common events. By default, when a power unlocks, the corresponding system switch will be set to true. If the power requires some event to happen, when the power is used, a corresponding common event will be called. For instance, time stop will cause the screen to be forcibly tinted a yellowish grey color, and all the sprites will stop moving. The common event will set a switch (time stopped), and set the tint. Then, when time is resumed, the switch (time stopped) will be unset, and the tint will be reset using $gameSystem._dayTime.updateEffects(). 
+  
+During the first portion of the game, the amount of powers used per day will be limited. With each corrupted person, this number will grow. It will cap at 10 until Nemain and Badb give you some power. Then this will be doubled to 20. Once Nemain and Badb have been captured, this will be set to -1. Doing so should allow infinite powers usage.
