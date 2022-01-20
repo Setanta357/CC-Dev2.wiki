@@ -15,7 +15,7 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [VN Choices](#vn-choices)  
 * [Day/Time](#daytime-system)  
 * [Status Window](#status-window)  
-* [Scene Player(#scene-player)
+* [Scene Player](#scene-player)
   
   
 ## Making Plug-ins
@@ -369,9 +369,9 @@ The img set to be used must be in a folder inside of img/scenes. Inside the fold
 **JSON**  
 In the data/scene folder, jsons containing scene information will be stored. These jsons will be formated as so:  
   
-```json
+```js
 {
-    img_set_name: "nam_of_image_folder",
+    img_set_name: "name_of_image_folder",
     img_sets: [[start_img, end_img],[start_img_2,end_img_2]...[start_img_n,end_img_n]],
     dialogs: [["dialog_line_1","dialog_line_2"],["dialog_line_3","dialog_line_4"],...["dialog_line_n-1","dialog_line_n"]],
     delay: transition_delay
