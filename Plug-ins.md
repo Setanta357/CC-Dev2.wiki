@@ -15,10 +15,7 @@ This section of the wiki will cover which plug-ins are used in the game, how to 
 * [VN Choices](#vn-choices)  
 * [Day/Time](#daytime-system)  
 * [Status Window](#status-window)  
-//Visustella Core MZ Plugin  
-//Visustella Messages Plugin  
-//Text Image plugin  
-
+* [Scene Player(#scene-player)
   
   
 ## Making Plug-ins
@@ -361,3 +358,32 @@ The format of the 'Profile.json' file will be as follows:
 ``` 
   
 All subsequent display information, such as 'status', 'current exp', and 'exp to next level' are gained from the progression system. The displayed image is ALSO gained from the progression system. However, instead of a bust image, this might be changed to a 75 - 85% full character image, which will most likely be stored in its own folder 'profile', but that has yet to be determined
+
+### Scene Player  
+  
+The scene player works by using a json, and an image set. 
+
+**Images**  
+The img set to be used must be in a folder inside of img/scenes. Inside the folder, each image must be labeled incrementally. It is recommended to start with img 1.png. The next images will then be labeled 2.png 3.png and so forth.  
+  
+**JSON**  
+In the data/scene folder, jsons containing scene information will be stored. These jsons will be formated as so:  
+  
+```json
+{
+    img_set_name: "nam_of_image_folder",
+    img_sets: [[start_img, end_img],[start_img_2,end_img_2]...[start_img_n,end_img_n]],
+    dialogs: [["dialog_line_1","dialog_line_2"],["dialog_line_3","dialog_line_4"],...["dialog_line_n-1","dialog_line_n"]],
+    delay: transition_delay
+}
+```
+ 
+Here, the img_set_name, is the name of the folder that the related images will be stored in. img_sets are the range of images to be 'repeated' to emulate animation. The arrays inside img_sets each contain only 2 elements, the start image number and the end image number. Each array of
+img numbers corresponds with a set of dialog lines in "dialogs". Each line in dialogs must be preceded by a name, using the following format:  
+`\\n[d+]`  
+Lastly, the delay is the amount of frames to wait between images. The smaller the delay, the faster the animation, as well as the inverse. This is to allow finer tuning.  
+  
+**Playing Scenes**  
+  
+To play a scene, use the command $sceneLoader.loadScene("scene_name") where "scene_name" is the name of the json file with the scene information. Note that the Scene_Play object creates a blurred out version of the background without added tint. This feature may be added later, as well as an
+option to blur the background upon creation.
