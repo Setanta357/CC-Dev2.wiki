@@ -25,51 +25,21 @@ This page is designed to hold the format, and description of all scenes in the g
   
 The currently proposed design for a scene, is a js based 'scene helper' that will play a scene using code.  
   
-In general, a scene will contain sets of images that will be displayed in sequence, repeatedly, to emulate a type of animation. Then, over the top of those images, a dialogue window will appear denoting what each character is saying. The groups of images that will be repeated will be loaded in tandem with the lines of dialogue that go with them.  
-  
+The scenes are built using a json file, and a set of images. The json file will be saved in data/scenes with whatever name you want to give it. The images used for the scene will be in img/scene under whatever directory you want to call it. The "img_set_name" in the json below needs to be the name of the directory that houses the images you wish to use. All images are loaded sequentially, and looped over, therefore all files must be named with a number, e.g. 1.png, 2.png, 3.png. In the img_sets every internal array denotes the start frame and the end frame of the animation loop. The loop that gets displayed depends on which set of dialog lines is currently being read. They typically have a 1 to 1 mapping, however if there are more dialog sets than image sets, the player will pause of the last image until all the dialog is complete. The game plays in 60 FPS, so the delay value is used to determine how many frames to wait before updating to the next frame.
+
 The images, and dialogues for a scene will be represented and saved in a json file. The file will have the format as below:  
 ```js  
 {
-    actor_id: actor_id,
-    level_1 : { 
-                images: [
-                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png'],
-                          [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
-                        ],
-               dialogue: [
-                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula'],
-                           ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
-                         ],
-    },
-    level_2 : { 
-                images: [
-                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png'],
-                          [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
-                        ],
-               dialogue: [
-                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula'],
-                           ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
-                         ],
-    },
-    level_3 : { 
-                images: [
-                          [ 'img1.png', 'img2.png', 'img3.png', 'img4.png'],
-                          [ 'img5.png', 'img6.png', 'img7.png', 'img8.png']
-                        ],
-               dialogue: [
-                           ['\n[2]Ipsum Lorem', '\n[3]consectetur adipiscing elit', '\n[2]Morbi placerat ligula'],
-                           ['\n[3]vel vulputate neque', '\n[3]Pellentesque rutrum ']
-                         ],
-    },
+    img_set_name: "img_set_name",
+    img_sets: [1,12],[13,19],[20,30]],
+    dialogs: [["\\n[d]...","\\n[d]..."],
+              ["\\n[d]...","\\n[d]..."],
+              ["\\n[d]...","\\n[d]..."]],
+    delay: 5
     
 }
 ```  
   
-Depending on the level of the character involved, the corresponding level entry will be chosen. Each set of images in images corresponds to a set of lines in dialogue. While the current dialogue set is active, the images will cycle. When the dialogue set increments to the next one, so will the images. By default, if there are more dialogue sets than image sets, once the dialogue set is further than the images, the image displayed will be the last one from the last set of images.  
-   
-The break down by level not only allows different dialogues, but also re-creation of scenes to use the right outfit. Later, some of the scenes may be re-done to also include the 'preg' option.  
-  
-The Scene helper will extract the \n[d] elements from the dialogue and use them to create the name window for the dialogue window. Any dialogue after the initial \n[d] will be replaced by inbuilt text translator from the system. 
   
 ## Prologue
   
