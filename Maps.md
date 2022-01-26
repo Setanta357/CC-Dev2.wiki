@@ -61,13 +61,15 @@ These are the current maps available:
 * Town
     * Apartment Exterior
         * Apartment Lobby
+        * Teresa's Apt (Planned)
         * MC Apartment
+        * Maria's Apt (Planned)
     * Store Exterior
         * Grocery Store
 * Downtown
     * East Street
-        * Bar
-        * Rosaline's Work
+        * Bar (Planned)  
+        * Rosaline's Work (Planned)  
     * West Street
     * City Hall
         * Main
@@ -84,6 +86,8 @@ Other Planned Locations:
 * Mayors Mansion
 * Factory
 * Uptown Neighborhood
+    * Lisa's House
+    * Principals House
 * Inner-city Neighborhood
 * Hospital
 * Zoo  
