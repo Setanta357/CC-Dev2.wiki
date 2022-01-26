@@ -66,6 +66,8 @@ These are the current maps available:
         * Grocery Store
 * Downtown
     * East Street
+        * Bar
+        * Rosaline's Work
     * West Street
     * City Hall
         * Main
