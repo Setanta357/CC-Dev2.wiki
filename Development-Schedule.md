@@ -29,4 +29,5 @@ Week | Planned | Developed
 12/26-1/1 | Message Busts, Message Bust Mod, VN Choices | Message Busts, Message Bust Mod, VN Choices, Disabled and Hidden Choices, Day/Time System, Preferences, Original Maps Resized, Map Doors and Transfers
 1/2 - 1/8 | Basic Character Sprites, Default and Level 0/1 Busts, Prologue | Basic Character Sprites, 5 Character Busts and Sprites
 1/9-1/16 | Finish Busts and Sprites, Start writing Quests File, Finish Neighbor House Map, Start Prologue | All basic character busts, Status Window, Quests, and Profiles files updated, Quest Log bug fixes, Scene Handler, Prologue Started
-1/17-1/23 | Finish Prologue, Introductory Quest, Teresa Rose and Dorothy Quests, Lvl 1 Scenes | Prologue, Introductory Quest, Teacher's Trouble Step 1
+1/17-1/23 | Finish Prologue, Introductory Quest, Teresa Rose and Dorothy Quests, Lvl 1 Scenes | Prologue, Introductory Quest, Teacher's Trouble Step 1  
+1/24-1/30 | Teacher's Trouble Quest Steps 2 and 3, Teresa Restroom and Classroom Scenes | Teacher's trouble Quest Step 2, 2 Restroom scene images (need dialog) 
