@@ -102,3 +102,23 @@ At lunchtime, another set of scenes will be available, these will take place in 
     * Second Teacher
     * Freya (possibly)
 * Reverse NTR (Force bryce to watch)
+  
+The next set of scenes will take place when she is found outside of work.  
+* Park BJ
+* Park VJ
+* Park Show (If she is corrupted enough) 
+* Store HJ  
+* Store VJ  
+* Store Threesome (if both her and maria are corrupted)  
+  
+This last set revolves more around the classroom as a whole, but I will attach them to Teresa 
+* Sex Ed  
+    * Level 4
+    * Level 5
+    * Student Join
+    * Other Student (not teresa, but gaby or freya probably)
+* Class Urine  
+* Timestop  
+* Class Corrupt  
+* Class Tentacles  
+* Class Training (Stuff like wooden horse, restraints, machines etc)
