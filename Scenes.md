@@ -81,4 +81,24 @@ Fade In. MC Pos to MC Young sprite. MC 'Where are we'. MC and MC Pos dialogue. E
 ## Rosaline  
 ## Rose  
 ## Teresa  
-
+  
+## Restroom Scenes
+  
+With the exception of the scene that happens during teresa's first corruption event, all restroom scenes will be available when the 'restroom' option is chosen during the morning class. These scenes will play in front of the urinals on a clear background. Currently the planned 'restroom' scenes are as follows:  
+* HJ  
+* BJ  
+* Irrumatio  
+* VJ  
+* AJ  
+* Urinating 
+  
+At lunchtime, another set of scenes will be available, these will take place in the classroom. They are as follows:
+* TJ
+* BJ
+* VJ
+* Threesomes
+    * Principal
+    * Rose
+    * Second Teacher
+    * Freya (possibly)
+* Reverse NTR (Force bryce to watch)
