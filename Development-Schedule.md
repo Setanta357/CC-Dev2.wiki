@@ -31,4 +31,4 @@ Week | Planned | Developed
 1/9-1/16 | Finish Busts and Sprites, Start writing Quests File, Finish Neighbor House Map, Start Prologue | All basic character busts, Status Window, Quests, and Profiles files updated, Quest Log bug fixes, Scene Handler, Prologue Started
 1/17-1/23 | Finish Prologue, Introductory Quest, Teresa Rose and Dorothy Quests, Lvl 1 Scenes | Prologue, Introductory Quest, Teacher's Trouble Step 1  
 1/24-1/30 | Teacher's Trouble Quest Steps 2 and 3, Teresa Restroom and Classroom Scenes | Teacher's trouble Quest Step 2, 2 Restroom scene images (need dialog), Teresa TJ and ThighJ (Needs Dialog)
-1/24-1/30 | Teacher's Trouble Quest Steps 3, 4, and 5, Teresa Restroom and Classroom Scenes, Fill Dialogs | Teacher's trouble Quest Steps 3, 4 and 5, Teresa Classroom desk H
+1/31-2/6 | Teacher's Trouble Quest Steps 3, 4, and 5, Teresa Restroom and Classroom Scenes, Fill Dialogs | Teacher's trouble Quest Steps 3, 4 and 5, Teresa Classroom desk H
