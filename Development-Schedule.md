@@ -35,6 +35,11 @@ Week | Planned | Developed
   
   
 ## Release Goals  
+  
+### Platforms  
+  
+Ideally, I would like to host accounts on Patreon, Subscribestar, Itch.io, and potentially even only fans if possible. F95Zone will contain the main posting for this game, as well as a link to the Patch needed. Patches will be on LewdPatcher 
+
 ### First Release  
   
 This release will be testing the waters. Teresa's events are nearly complete, I would also like to give Rose, Dorothy, and Christina some events. Lisa's story line will be a core selling point, so I want to add at least up to Event 2 for her to show that its a revenge option. I will also need to include at a minimum, Day/Time information to the main menu, Advancing Period events, dialogs for NPCs, 'Not Implemented Yet' lines for certain areas. Below is a list of all features to be done/added for Initial release:  
