@@ -31,4 +31,32 @@ Week | Planned | Developed
 1/9-1/16 | Finish Busts and Sprites, Start writing Quests File, Finish Neighbor House Map, Start Prologue | All basic character busts, Status Window, Quests, and Profiles files updated, Quest Log bug fixes, Scene Handler, Prologue Started
 1/17-1/23 | Finish Prologue, Introductory Quest, Teresa Rose and Dorothy Quests, Lvl 1 Scenes | Prologue, Introductory Quest, Teacher's Trouble Step 1  
 1/24-1/30 | Teacher's Trouble Quest Steps 2 and 3, Teresa Restroom and Classroom Scenes | Teacher's trouble Quest Step 2, 2 Restroom scene images (need dialog), Teresa TJ and ThighJ (Needs Dialog)
-1/31-2/6 | Teacher's Trouble Quest Steps 3, 4, and 5, Teresa Restroom and Classroom Scenes, Fill Dialogs | Teacher's trouble Quest Steps 3, 4 and 5, Teresa Classroom desk H
+1/31-2/6 | Teacher's Trouble Quest Steps 3, 4, and 5, Teresa Restroom and Classroom Scenes, Fill Dialogs | Teacher's trouble Quest Steps 3, 4 and 5, Teresa Classroom desk H  
+  
+  
+## Release Goals  
+### First Release  
+  
+This release will be testing the waters. Teresa's events are nearly complete, I would also like to give Rose, Dorothy, and Christina some events. Lisa's story line will be a core selling point, so I want to add at least up to Event 2 for her to show that its a revenge option. I will also need to include at a minimum, Day/Time information to the main menu, Advancing Period events, dialogs for NPCs, 'Not Implemented Yet' lines for certain areas. Below is a list of all features to be done/added for Initial release:  
+* Quest Log  (Completed)  
+* Character Sprites  (Completed)  
+* Status Window  (Completed)  
+* Options/Preferences  (Completed)  
+* Progression System  (Completed)  
+* Gab Messages  (Completed)  
+* Day/Time System  (Completed)  
+* Teresa up to Event 3  (Completed)  
+* Rose up to Event 2  
+* Dorothy up to Event 2  
+* Lisa up to Event 2  
+* Christine up to Event 1
+* Jenny Intro
+* Patch Detector to Enable True Story  
+* Advance Time Events  
+* Morning/Afternoon Classes  (In Progress)  
+* Lunch Time  (In Progress)  
+* Maria at Store (No Events)  
+* Work at Techies Available  
+* Dinner Scenes (Basic - Christine Dialog for Level 0 and Level 1)
+* Rosaline Dialogs
+* Freya Dialogs
