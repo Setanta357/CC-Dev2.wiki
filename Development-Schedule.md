@@ -58,8 +58,8 @@ This release will be testing the waters. Teresa's events are nearly complete, I 
 * Jenny Intro
 * Patch Detector to Enable True Story  
 * Advance Time Events  
-* Morning/Afternoon Classes  (In Progress)  
-* Lunch Time  (In Progress)  
+* Morning/Afternoon Classes  (Completed)  
+* Lunch Time  (Completed)  
 * Maria at Store (No Events)  
 * Work at Techies Available  
 * Dinner Scenes (Basic - Christine Dialog for Level 0 and Level 1)
