@@ -92,11 +92,11 @@ Design Note: She is designed after 177013.
 ### Locations
  --- | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday
 ---|---|---|---|---|---|---|---
-Morning | - | - | - | - | - | - | - 
-Noon | - | - | - | - | - | - | - 
-Afternoon | - | - | - | - | - | - | - 
-Evening| - | - | - | - | - | - | - 
-Night | - | - | - | - | - | - | -  
+Morning | Jenny's House | Home | Home | Home | Home | Home | Jenny's House 
+Noon | Home | School | School | School | School | School | Jenny's House 
+Afternoon | Home | School | School | School | School | School | Jenny's House  
+Evening| Home | Home | Home | Jenny's House | Home | Jenny's House | Jenny's House  
+Night | Sleeping | Sleeping | Sleeping | Sleeping | Sleeping | Jenny's House | Sleeping  
   
 ### Quest Lines
   
