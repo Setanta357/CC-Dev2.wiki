@@ -56,11 +56,11 @@ This release will be testing the waters. Teresa's events are nearly complete, I 
 * Gab Messages  (Completed)  
 * Day/Time System  (Completed)  
 * Teresa up to Event 3  (Completed)  
-* Rose up to Event 2  
+* Rose up to Event 2  (In progress)
 * Dorothy up to Event 2  
 * Lisa up to Event 2  
-* Christine up to Event 1
-* Jenny Intro
+* Christine up to Event 1 (Need Scene Images)
+* Jenny Intro (Completed)
 * Patch Detector to Enable True Story  
 * Advance Time Events  
 * Morning/Afternoon Classes  (Completed)  
