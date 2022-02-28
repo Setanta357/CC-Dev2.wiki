@@ -566,10 +566,10 @@ Rose is friendly with the MC, she sees him often because of the amount of time B
 * Talk to Dorothy and find out what to get rose to be forgiven (She mentions the title of a book)
 * Buy her the book
 * Get sent back to the Nurse's Office
-    * In the office, give her the book and apologize, then cast spell, this causes **Event 2**  
+    * In the office, give her the book and apologize (formerly this would cause event 2, but im rethinking this) 
 * Go to class in the morning  
     * During class, ask to be excused to go to the nurse's office (this teleports the MC to the Nurse's office)  
-* Talk to Rose, this causes **Event 3**  
+    * Talk to Rose, this causes **Event 2**  
 * TBD  
   
 ## Teresa  
