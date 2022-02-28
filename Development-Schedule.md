@@ -33,9 +33,9 @@ Week | Planned | Developed
 1/24-1/30 | Teacher's Trouble Quest Steps 2 and 3, Teresa Restroom and Classroom Scenes | Teacher's trouble Quest Step 2, 2 Restroom scene images (need dialog), Teresa TJ and ThighJ (Needs Dialog)
 1/31-2/6 | Teacher's Trouble Quest Steps 3, 4, and 5, Teresa Restroom and Classroom Scenes, Fill Dialogs | Teacher's trouble Quest Steps 3, 4 and 5, Teresa Classroom desk H  
 2/7-2/14 | Christine's Emerges Quest Steps 1 and 2, Introduce Jenny, Naughty Nurse Quest Steps 1 - 6 | Introduced Jenny, CE Quest Step 1 and 2
-2/15 - 2/21 | CE Scene, School Convo Naughty Nurse Quest Steps 1-6 | None
-2/22 - 2/27 | CE Scene, School Convo Naughty Nurse Quest Steps 1-6 | TBD
-2/28 - 3/6 | CE Scene, School Convo Naughty Nurse Quest Steps 1-6 | TBD
+2/15 - 2/21 | CE Scene, School Convo Naughty Nurse Quest Steps 1-5 | None
+2/22 - 2/27 | CE Scene, School Convo Naughty Nurse Quest Steps 1-5 | TBD
+2/28 - 3/6 | CE Scene, School Convo Naughty Nurse Quest Steps 1-5 | TBD
   
   
   
